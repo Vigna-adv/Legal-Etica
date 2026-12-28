@@ -87,34 +87,21 @@
     .dores li:last-child { border-bottom: 1px solid var(--cor-fio); }
     .dores svg { width: 32px; height: 32px; fill: none; stroke: var(--cor-acento); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 
-    /* Risco e prevenção */
-    .alerta .miolo { position: relative; display: grid; gap: var(--e-8); }
-    .alerta p { font: 500 clamp(1.5rem, 1.2rem + 1vw, 2rem)/1.32 var(--fonte-titulo); letter-spacing: -0.01em; color: #fff; text-wrap: pretty; }
-    .alerta em { color: var(--rosa); }
-    .alerta p + p { padding-top: var(--e-8); border-top: 1px solid rgb(242 243 247 / .28); }
-
     /* 3. Sete passos */
     .texto2 { display: grid; gap: var(--e-4); }
     .passos { counter-reset: p; display: grid; }
-    .passos li { counter-increment: p; display: grid; grid-template-columns: 56px 1fr; gap: 0 var(--e-4); padding: var(--e-6) 0; border-top: 1px solid var(--cor-fio); }
-    .passos li::before { content: "0" counter(p); grid-row: span 2; font: 500 2.25rem/1 var(--fonte-titulo); color: var(--cor-acento); }
-    .passos p { color: var(--cor-texto-suave); }
+    .passos li { counter-increment: p; display: grid; grid-template-columns: 56px 1fr; gap: 0 var(--e-4); padding: var(--e-6) 0; border-top: 1px solid var(--cor-noite-fio); }
+    .passos li::before { content: "0" counter(p); grid-row: span 2; font: 500 2.25rem/1 var(--fonte-titulo); color: var(--rosa); }
+    .passos p { color: #D3D6E4; }
     .sub { font: 600 1.25rem/1.4 var(--fonte-texto); margin-bottom: var(--e-4); }
 
     /* 4. Diferenciais */
-    .grandes { display: grid; border-top: 1px solid var(--cor-noite-fio); }
-    .grandes li { padding: var(--e-6) 0; border-bottom: 1px solid var(--cor-noite-fio); display: grid; grid-template-columns: 5.25rem 1fr; gap: 0 var(--e-4); grid-template-rows: auto 1fr; align-items: start; }
-    .grandes b { grid-row: span 2; font: 500 4rem/.9 var(--fonte-titulo); color: var(--rosa); }
-    .grandes p { color: #D3D6E4; font-size: var(--t-pequeno); line-height: 1.55; margin-top: 2px; }
-    .mais { margin-top: var(--e-8); max-width: 74ch; color: #D3D6E4; }
-    .mais strong { color: #fff; font-weight: 600; }
-
-    /* 5. Base legal */
-    .leis { display: grid; }
-    .leis li { padding: var(--e-4) 0; border-top: 1px solid var(--cor-fio); color: var(--cor-texto-suave); }
-    .leis li:last-child { border-bottom: 1px solid var(--cor-fio); }
-    .leis b { display: block; font: 600 1.25rem/1.35 var(--fonte-titulo); color: var(--cor-marinho); }
-    .arremate { margin-top: var(--e-6); font-weight: 600; color: var(--cor-marinho); }
+    .grandes { display: grid; border-top: 1px solid var(--cor-fio); }
+    .grandes li { padding: var(--e-6) 0; border-bottom: 1px solid var(--cor-fio); display: grid; grid-template-columns: 5.25rem 1fr; gap: 0 var(--e-4); grid-template-rows: auto 1fr; align-items: start; }
+    .grandes b { grid-row: span 2; font: 500 4rem/.9 var(--fonte-titulo); color: var(--cor-acento); }
+    .grandes p { color: var(--cor-texto-suave); font-size: var(--t-pequeno); line-height: 1.55; margin-top: 2px; }
+    .mais { margin-top: var(--e-8); max-width: 74ch; color: var(--cor-texto-suave); }
+    .mais strong { color: var(--cor-marinho); font-weight: 600; }
 
     /* 6. Público */
     .publico li { position: relative; padding: var(--e-3) 0 var(--e-3) var(--e-8); border-top: 1px solid var(--cor-fio); font-weight: 500; color: var(--cor-marinho); }
@@ -199,13 +186,6 @@
       .duas2 .cab { margin-bottom: 0; }
       .cola { position: sticky; top: 104px; }
       .grandes { grid-template-columns: repeat(3, 1fr); }
-      .alerta .miolo { grid-template-columns: 1fr 1fr; gap: 0; align-items: stretch; }
-      .alerta p:first-child { padding-right: 64px; }
-      .alerta p + p { padding: 0 0 0 64px; border-top: 0; border-left: 1px solid rgb(242 243 247 / .28); }
-      .leis { grid-template-columns: 1fr 1fr; column-gap: 48px; }
-      .leis li:nth-last-child(2) { border-bottom: 1px solid var(--cor-fio); }
-      #base-legal .miolo { position: relative; }
-      .arremate { position: absolute; right: 0; bottom: 0; width: calc(50% - 24px); height: 80px; margin: 0; display: flex; align-items: center; }
       .marca .duas2 { align-items: center; }
       .oferta .duas2 { grid-template-columns: 1fr 1fr; align-items: center; gap: 72px; }
       .fixo { inset: 0 0 auto; padding: var(--e-2) 0; border: 0; border-bottom: 1px solid var(--cor-fio); translate: 0 -110%; }
@@ -235,9 +215,9 @@
       <img class="logo" src="assets/logo-branca.webp" width="600" height="152" alt="Legal Ética by LegalControl">
       <div class="duas">
         <div>
-          <p class="rotulo">E-book | Compliance e integridade corporativa</p>
-          <h1>Sua empresa tem um canal de denúncias. <em>Mas está preparada para tratar uma denúncia?</em></h1>
-          <p class="lead">Conheça os 7 passos para estruturar a gestão de denúncias da sua empresa, reduzir riscos e fortalecer seus mecanismos de integridade.</p>
+          <p class="rotulo">E-book | Guia Visual do Canal de Denúncias</p>
+          <h1>Quando uma denúncia chega, <em>sua empresa sabe como agir?</em></h1>
+          <p class="lead">Conheça os 7 passos para transformar o tratamento de denúncias em um processo estruturado, confiável e alinhado às boas práticas de compliance.</p>
           <ul class="nums">
             <li><b>37</b>páginas</li>
             <li><b>7</b>passos práticos</li>
@@ -273,14 +253,7 @@
       </div>
     </section>
 
-    <section class="escura alerta" id="prevencao">
-      <div class="miolo">
-        <p>A ausência de procedimentos claros <em>pode comprometer</em> a confidencialidade, a qualidade das investigações e a credibilidade do programa de integridade.</p>
-        <p>Estruturar esses processos <em>antes que uma denúncia aconteça</em> é uma importante medida de prevenção e gestão de riscos.</p>
-      </div>
-    </section>
-
-    <section id="passos">
+    <section class="escura" id="passos">
       <div class="miolo duas2">
         <div class="cola">
           <div class="texto2">
@@ -306,7 +279,7 @@
       </div>
     </section>
 
-    <section class="escura" id="ferramentas">
+    <section class="suave" id="ferramentas">
       <div class="miolo">
         <div class="cab"><h2>Mais do que conteúdo. <em>Ferramentas para aplicar na sua empresa.</em></h2></div>
         <ul class="grandes">
@@ -318,25 +291,6 @@
           <li><b>7</b><h3>passos para gestão de denúncias</h3><p>Estruture o fluxo de tratamento das manifestações, do recebimento à conclusão.</p></li>
         </ul>
         <p class="mais">O guia também reúne <strong>indicadores de acompanhamento</strong>, orientações sobre <strong>LGPD e confidencialidade</strong> e boas práticas de <strong>prevenção de retaliações</strong>.</p>
-      </div>
-    </section>
-
-    <section class="suave" id="base-legal">
-      <div class="miolo">
-        <div class="cab">
-          <h2>Conhecimento técnico conectado à <em>realidade das empresas.</em></h2>
-          <p class="lead">O conteúdo foi desenvolvido com base na legislação brasileira e nas boas práticas de compliance e gestão de denúncias, contemplando temas relacionados à:</p>
-        </div>
-        <ul class="leis">
-          <li><b>Lei nº 14.457/2022</b>Prevenção e combate ao assédio e à violência no trabalho</li>
-          <li><b>NR-1</b>Gerenciamento de riscos ocupacionais</li>
-          <li><b>Lei nº 12.846/2013</b>Lei Anticorrupção</li>
-          <li><b>LGPD</b>Lei Geral de Proteção de Dados</li>
-          <li><b>ISO 37002</b>Gestão de denúncias</li>
-          <li><b>ISO 37001</b>Gestão antissuborno</li>
-          <li><b>ISO 37301</b>Gestão de compliance</li>
-        </ul>
-        <p class="arremate">Orientações técnicas apresentadas de maneira visual, objetiva e aplicável à rotina corporativa.</p>
       </div>
     </section>
 
@@ -428,7 +382,7 @@
           <div class="campo"><label for="f-porte">Quantos colaboradores sua empresa possui?</label><select id="f-porte" name="funcionarios" required aria-describedby="e-porte"><option value="">Selecione</option><option>Até 49 colaboradores</option><option>De 50 a 99 colaboradores</option><option>De 100 a 249 colaboradores</option><option>De 250 a 499 colaboradores</option><option>De 500 a 999 colaboradores</option><option>1.000 ou mais colaboradores</option></select><span class="erro" id="e-porte" data-msg="Selecione uma faixa."></span></div>
           <div class="campo"><label for="f-canal">Sua empresa possui um canal de denúncias?</label><select id="f-canal" name="canal" required aria-describedby="e-canal"><option value="">Selecione</option><option>Sim, utilizamos uma plataforma especializada</option><option>Sim, utilizamos um canal interno</option><option>Ainda não possuímos</option><option>Estamos em fase de implementação</option><option>Não sei informar</option></select><span class="erro" id="e-canal" data-msg="Selecione uma opção."></span></div>
           <label class="aceite"><input type="checkbox" name="aceite"><span>Desejo receber conteúdos e comunicações comerciais da Legal Ética por e-mail e WhatsApp. <i>(Opcional)</i></span></label>
-          <p class="dados">Ao continuar, seus dados são registrados pela Legal Ética antes do pagamento, mesmo que a compra não seja concluída. Eles são usados para registrar seu interesse no guia, dar continuidade ao pedido e conhecer o perfil da sua empresa, inclusive para análise comercial. O envio de comunicações comerciais depende da opção acima. <a data-politica href="#" target="_blank" rel="noopener" hidden>Política de Privacidade</a></p>
+          <p class="dados">Ao continuar, seus dados são registrados pela Legal Ética antes do pagamento, mesmo que a compra não seja concluída. Eles são usados para registrar seu interesse no guia, dar continuidade ao pedido e conhecer o perfil da sua empresa, inclusive para análise comercial. O envio de comunicações comerciais depende da opção acima.</p>
           <button class="botao" type="submit">Continuar para o pagamento · R$ 7,90</button>
           <p role="status"></p>
           <noscript><p class="erro">Para enviar o formulário, ative o JavaScript no navegador.</p></noscript>
@@ -459,7 +413,6 @@
       <nav aria-label="Canais da Legal Ética">
         <a href="https://legaletica.com/" target="_blank" rel="noopener">Site oficial</a>
         <a href="https://www.instagram.com/legaletica_/" target="_blank" rel="noopener">Instagram @legaletica_</a>
-        <a data-politica href="#" target="_blank" rel="noopener" hidden>Política de Privacidade</a>
       </nav>
     </div>
   </footer>
@@ -474,15 +427,12 @@
       conversao: 'LE - E-book Canal de Denúncias - Compra',
       // Checkout
       hotmart: 'https://pay.hotmart.com/J109026185M',
-      // Endereço da política. Vazio = o link não aparece.
-      politica: '',
       // Contêiner do Google Tag Manager. Ex.: 'GTM-XXXXXXX'. Vazio = nada é carregado.
       gtm: ''
     };
 
     const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
-    if (CONFIG.politica) $$('[data-politica]').forEach(a => { a.href = CONFIG.politica; a.hidden = false; });
 
     /* ---------- Eventos ----------
        Cada etapa vira um evento no dataLayer, sem nome, e-mail ou telefone.
