@@ -3,597 +3,576 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guia visual do canal de denúncias | Legal Ética</title>
-  <meta name="claude:search" content="Landing page do e-book Guia visual do canal de denúncias, da Legal Ética: 7 passos para organizar o tratamento de denúncias na empresa, com checklist, preço e formulário de compra.">
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <title>Guia Visual do Canal de Denúncias | Legal Ética</title>
+  <meta name="description" content="Conheça os 7 passos para estruturar a gestão de denúncias da sua empresa. E-book com 37 páginas ilustradas, modelos práticos e checklist de autoavaliação com 34 perguntas.">
+  <link rel="canonical" href="https://vigna-adv.github.io/Legal-Etica/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Legal Ética">
+  <meta property="og:title" content="Guia Visual do Canal de Denúncias | Legal Ética">
+  <meta property="og:description" content="Conheça os 7 passos para estruturar a gestão de denúncias da sua empresa. E-book com 37 páginas ilustradas, modelos práticos e checklist de autoavaliação com 34 perguntas.">
+  <meta property="og:url" content="https://vigna-adv.github.io/Legal-Etica/">
+  <meta property="og:image" content="https://vigna-adv.github.io/Legal-Etica/assets/og-guia-visual.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Capa do Guia Visual do Canal de Denúncias, da Legal Ética">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0D24">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="tokens.css">
   <style>
-    /* Prévia: título e subtítulo em grotesca moderna (pedido do Lucas, 11/12). O site da marca usa Spectral; decidir antes de levar ao tokens.css. */
-    :root { --fonte-titulo: "Bricolage Grotesque", "Inter", Arial, sans-serif; --rx: 0deg; --ry: 0deg; --cor-tinta: #FF5C64; --cor-painel: #141836; }
+    :root { --rosa: #FF6B74; }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--cor-noite); color: var(--cor-papel); font: 400 var(--t-corpo)/1.6 var(--fonte-texto); -webkit-font-smoothing: antialiased; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--cor-papel-claro); color: var(--cor-texto); font: 400 var(--t-corpo)/1.65 var(--fonte-texto); -webkit-font-smoothing: antialiased; }
+    img, svg { display: block; max-width: 100%; }
+    img { height: auto; }
+    h1, h2, h3, p, ul, ol, figure { margin: 0; }
+    ul, ol { padding: 0; list-style: none; }
+    h1, h2 { font-family: var(--fonte-titulo); font-weight: 500; letter-spacing: -0.015em; text-wrap: balance; color: var(--cor-marinho); }
+    h1 { font-size: clamp(2.125rem, 1.35rem + 2.7vw, 3.5rem); line-height: 1.1; }
+    h2 { font-size: clamp(1.875rem, 1.35rem + 1.9vw, 2.875rem); line-height: 1.14; }
+    h1 em, h2 em { font-style: italic; color: var(--cor-acento); }
+    h3 { font: 600 1.125rem/1.4 var(--fonte-texto); color: var(--cor-marinho); }
+    a { color: inherit; }
+    .miolo { width: min(100% - 48px, var(--largura)); margin-inline: auto; }
+    section { padding-block: clamp(64px, 8vw, 112px); }
+    #compra { scroll-margin-top: 48px; }
+    .suave { background: var(--cor-papel); }
+    .escura { position: relative; overflow: hidden; background: radial-gradient(60% 80% at 100% 0, rgb(221 10 20 / .22), rgb(221 10 20 / 0) 70%), linear-gradient(160deg, var(--cor-noite), #11155A); color: var(--cor-papel); }
+    .escura :is(h1, h2, h3) { color: #fff; }
+    .escura :is(h1, h2) em { color: var(--rosa); }
+    .escura .lead { color: #D3D6E4; }
+    .lead { font-size: 1.1875rem; line-height: 1.6; color: var(--cor-texto-suave); max-width: 62ch; }
+    .cab { display: grid; gap: var(--e-4); margin-bottom: var(--e-12); max-width: 800px; }
+    .rotulo { font-size: var(--t-rotulo); font-weight: 700; letter-spacing: .12em; line-height: 1.5; text-transform: uppercase; }
+    .botao { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px var(--e-8); border: 0; border-radius: var(--raio-botao); background: var(--cor-acento); color: #fff; font: 700 1.0625rem/1.2 var(--fonte-texto); text-align: center; text-decoration: none; cursor: pointer; transition: background-color var(--d-estado); }
+    .botao:hover { background: var(--cor-acento-hover); }
+    .botao:active { scale: .98; }
+    :focus-visible { outline: 3px solid var(--cor-marinho); outline-offset: 3px; }
+    .escura :focus-visible, footer :focus-visible { outline-color: #fff; }
 
-    /* Palco fixo: a sala fica, a foto troca em fusão a cada passo. */
-    .palco { position: fixed; inset: 0; overflow: hidden; }
-    /* A caixa da foto tem 116% da altura e y até 50%: os 14% de baixo (marca do plano gratuito) nunca entram no quadro. Zoom sempre >= 1. */
-    .palco img { position: absolute; left: 0; top: 0; width: 100%; height: 116%; object-fit: cover; object-position: var(--x, 65%) 40%; opacity: 0; --s0: var(--de, 1); --s: var(--para, 1.06); transform-origin: var(--ox, 65%) var(--oy, 30%); transform: scale(var(--s0)); transition: opacity 900ms var(--ease-padrao), transform var(--dur, 7s) var(--ease-saida); }
-    .palco img.on { opacity: 1; transform: scale(var(--s)); }
-    .palco::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(10 13 36 / .93) 0 34%, rgb(10 13 36 / 0) 70%); transition: background-color 600ms; }
+    /* Curvas da capa do e-book */
+    .curvas { position: absolute; max-width: none; pointer-events: none; }
+    .curvas-topo { right: -330px; bottom: -190px; width: 820px; }
 
-    main { position: relative; z-index: 1; }
-    .cena { min-height: 100vh; min-height: 100svh; display: grid; align-items: center; padding-block: var(--e-16) var(--e-24); }
-    .texto { width: min(100% - 48px, 1180px); margin-inline: auto; }
-    .texto > * { max-width: 560px; opacity: 0; transform: translateY(20px); transition: opacity 350ms var(--ease-saida), transform 400ms var(--ease-saida); }
-    .vista .texto > * { opacity: 1; transform: none; }
-    .vista .texto > :nth-child(2) { transition-delay: 60ms; } .vista .texto > :nth-child(3) { transition-delay: 120ms; } .vista .texto > :nth-child(4) { transition-delay: 180ms; } .vista .texto > :nth-child(5) { transition-delay: 240ms; } .vista .texto > :nth-child(6) { transition-delay: 300ms; }
+    /* 1. Topo */
+    .hero { padding-block: var(--e-8) clamp(56px, 7vw, 96px); }
+    .hero .logo { width: 184px; }
+    .hero .duas { display: grid; gap: var(--e-12); align-items: center; margin-top: var(--e-12); }
+    .hero .rotulo { color: var(--rosa); margin-bottom: var(--e-4); }
+    .hero .lead { margin-top: var(--e-6); max-width: 52ch; }
+    .nums { display: flex; flex-wrap: wrap; gap: var(--e-4) var(--e-8); margin-top: var(--e-8); }
+    .nums li { font-size: var(--t-pequeno); line-height: 1.35; color: #D3D6E4; max-width: 8.5em; }
+    .nums li + li { padding-left: var(--e-8); border-left: 1px solid rgb(242 243 247 / .22); }
+    .nums b { display: block; font: 500 2.25rem/1 var(--fonte-titulo); color: #fff; margin-bottom: 6px; }
+    .compra { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-4) var(--e-8); margin-top: var(--e-8); }
+    .preco { color: #D3D6E4; font-size: 1.1875rem; }
+    .preco s { text-decoration-color: var(--rosa); text-decoration-thickness: 2px; }
+    .preco strong { margin-left: 4px; color: #fff; white-space: nowrap; font: 600 2.25rem/1.2 var(--fonte-titulo); }
+    .hero .nota { margin-top: var(--e-4); font-size: var(--t-pequeno); color: var(--cor-noite-suave); }
+    .livro3d { perspective: 1400px; justify-self: center; width: min(66vw, 370px); padding-right: 24px; }
+    .livro { --z: 13px; position: relative; aspect-ratio: 900 / 1273; transform-style: preserve-3d; transform: rotateX(3deg) rotateY(-20deg); transition: transform 600ms var(--ease-saida); }
+    .livro3d:hover .livro { transform: rotateX(1deg) rotateY(-9deg); }
+    .livro img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 2px 4px 4px 2px; transform: translateZ(var(--z)); }
+    .livro::before { content: ""; position: absolute; right: 0; top: 3px; width: calc(2 * var(--z)); height: calc(100% - 6px); transform: translateX(var(--z)) rotateY(90deg); background: repeating-linear-gradient(90deg, #E6E8EF 0 2px, #B9BDCB 2px 3px); }
+    .livro::after { content: ""; position: absolute; inset: 0; transform: translateZ(calc(-1 * var(--z))); background: var(--cor-noite); box-shadow: 0 32px 56px rgb(0 0 0 / .55); }
 
-    .rotulo { font-size: var(--t-rotulo); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--cor-noite-suave); margin: 0 0 var(--e-4); }
-    h1, h2 { font-family: var(--fonte-titulo); font-weight: 700; letter-spacing: -0.04em; margin: 0 0 var(--e-6); text-wrap: balance; }
-    h1 { font-size: clamp(2.75rem, 1.4rem + 5.6vw, 6rem); line-height: .95; }
-    h1 u { display: inline-block; text-decoration: none; padding-bottom: .04em; background: linear-gradient(var(--cor-acento), var(--cor-acento)) 0 100% / 100% .09em no-repeat; animation: sobe 600ms var(--ease-saida) 500ms both, risca 700ms var(--ease-saida) 900ms both; }
-    @keyframes sobe { from { opacity: 0; transform: translateY(.5em); } }
-    @keyframes risca { from { background-size: 0 .09em; } }
-    h2 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4.5rem); line-height: .98; }
-    .n { display: block; font: 800 clamp(5rem, 3rem + 9vw, 11rem)/.8 var(--fonte-titulo); letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1.5px rgb(242 243 247 / .55); margin-bottom: var(--e-4); }
-    .texto p { margin: 0 0 var(--e-6); font: 400 1.25rem/1.45 var(--fonte-titulo); letter-spacing: -0.01em; }
-    .itens { list-style: none; margin: 0 0 var(--e-6); padding: 0; }
-    .itens li { position: relative; padding: var(--e-2) 0 var(--e-2) var(--e-8); border-top: 1px solid var(--cor-noite-fio); }
-    .itens li::before { content: ""; position: absolute; left: 0; top: 1.1em; width: 14px; height: 3px; background: var(--cor-acento); }
-    .m { display: none; }
-    .botao { position: relative; overflow: hidden; display: inline-flex; align-items: center; min-height: 56px; padding: 0 var(--e-8); border-radius: var(--raio-botao); background: var(--cor-acento); color: #fff; font: 700 1.0625rem/1 var(--fonte-texto); text-decoration: none; transition: background-color var(--d-estado), translate var(--d-estado); }
-    .botao:hover { background: var(--cor-acento-hover); translate: 0 -2px; }
-    .botao::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, rgb(255 255 255 / 0) 40%, rgb(255 255 255 / .28) 50%, rgb(255 255 255 / 0) 60%) 130% 0 / 250% 100% no-repeat; transition: background-position 700ms var(--ease-saida); }
-    .botao:hover::after { background-position: -40% 0; }
-    /* Resposta ao toque: no celular não existe hover */
-    .botao, .faq summary { -webkit-tap-highlight-color: transparent; }
-    .botao:active { scale: .97; }
-    .botao:focus-visible { outline: 3px solid var(--cor-papel); outline-offset: 3px; }
+    /* 2. Problema */
+    .dores { display: grid; }
+    .dores li { display: grid; grid-template-columns: 32px 1fr; gap: var(--e-6); align-items: center; padding: var(--e-6) 0; border-top: 1px solid var(--cor-fio); font: 500 clamp(1.1875rem, 1rem + .6vw, 1.4375rem)/1.35 var(--fonte-titulo); color: var(--cor-marinho); }
+    .dores li:last-child { border-bottom: 1px solid var(--cor-fio); }
+    .dores svg { width: 32px; height: 32px; fill: none; stroke: var(--cor-acento); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 
-    .ficha { color-scheme: dark; }
-    .listas li { transition: background-color 300ms, color 300ms; }
-    .texto p.nota { font: 400 var(--t-pequeno)/1.5 var(--fonte-texto); letter-spacing: 0; color: var(--cor-noite-suave); margin-bottom: var(--e-6); }
+    /* Risco e prevenção */
+    .alerta .miolo { position: relative; display: grid; gap: var(--e-8); }
+    .alerta p { font: 500 clamp(1.5rem, 1.2rem + 1vw, 2rem)/1.32 var(--fonte-titulo); letter-spacing: -0.01em; color: #fff; text-wrap: pretty; }
+    .alerta em { color: var(--rosa); }
+    .alerta p + p { padding-top: var(--e-8); border-top: 1px solid rgb(242 243 247 / .28); }
 
+    /* 3. Sete passos */
+    .texto2 { display: grid; gap: var(--e-4); }
+    .passos { counter-reset: p; display: grid; }
+    .passos li { counter-increment: p; display: grid; grid-template-columns: 56px 1fr; gap: 0 var(--e-4); padding: var(--e-6) 0; border-top: 1px solid var(--cor-fio); }
+    .passos li::before { content: "0" counter(p); grid-row: span 2; font: 500 2.25rem/1 var(--fonte-titulo); color: var(--cor-acento); }
+    .passos p { color: var(--cor-texto-suave); }
+    .sub { font: 600 1.25rem/1.4 var(--fonte-texto); margin-bottom: var(--e-4); }
 
-    /* Guia em 3D: capa escura com faixa vermelha, flutua na frente da foto em "o que você recebe" e inclina com o ponteiro */
-    .palco3d { position: relative; justify-self: center; width: min(100%, 380px); }
-    .guia3d { --w: clamp(150px, 46%, 190px); position: absolute; right: -8%; bottom: -6%; width: var(--w); perspective: 1200px; }
-    .livro { position: relative; aspect-ratio: 1 / 1.414; transform-style: preserve-3d; transform: rotateX(calc(5deg + var(--rx))) rotateY(calc(-26deg + var(--ry))); transition: transform 500ms var(--ease-saida); }
-    .livro .capa { position: absolute; inset: 0; overflow: hidden; transform: translateZ(var(--z, 11px)); background: linear-gradient(115deg, rgb(255 255 255 / .12), rgb(255 255 255 / 0) 42%), linear-gradient(90deg, var(--cor-acento) 0 9%, rgb(0 0 0 / 0) 9%), linear-gradient(180deg, rgb(10 13 36 / .92) 0 30%, rgb(10 13 36 / .25) 58%, rgb(10 13 36 / .94)), url(assets/cenas/cena-0.webp) 62% 20% / auto 135% no-repeat var(--cor-marinho); color: var(--cor-papel); border-radius: 2px 4px 4px 2px; padding: 12% 10% 10% 19%; display: flex; flex-direction: column; container-type: inline-size; }
-    .livro::before { content: ""; position: absolute; right: 0; top: 2px; width: calc(2 * var(--z, 11px)); height: calc(100% - 4px); transform: translateX(var(--z, 11px)) rotateY(90deg); background: repeating-linear-gradient(90deg, #E6E8EF 0 2px, #B9BDCB 2px 3px); }
-    .livro::after { content: ""; position: absolute; inset: 0; transform: translateZ(calc(-1 * var(--z, 11px))); background: var(--cor-noite); border-radius: 2px; box-shadow: 0 24px 40px rgb(0 0 0 / .6); }
-    /* Acabamento da capa: filete interno e um brilho que atravessa de tempos em tempos */
-    .capa::before { content: ""; position: absolute; inset: 5% 5% 5% 14%; border: 1px solid rgb(242 243 247 / .22); }
-    .capa::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, rgb(255 255 255 / 0) 42%, rgb(255 255 255 / .18) 50%, rgb(255 255 255 / 0) 58%) 120% 0 / 250% 100% no-repeat; animation: brilho 6s ease-in-out infinite; }
-    @keyframes brilho { 0%, 55% { background-position: 120% 0; } 100% { background-position: -40% 0; } }
-    .capa small { font-size: 5cqw; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--cor-noite-suave); }
-    .capa b { font: 700 13.5cqw/1 var(--fonte-titulo); letter-spacing: -0.03em; margin-top: 8%; }
-    .capa i { font: 800 50cqw/.8 var(--fonte-titulo); font-style: normal; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1px var(--cor-papel); margin-top: auto; }
-    .capa em { font: 700 4.4cqw/1.3 var(--fonte-texto); font-style: normal; letter-spacing: .12em; text-transform: uppercase; margin-top: 8%; }
+    /* 4. Diferenciais */
+    .grandes { display: grid; border-top: 1px solid var(--cor-noite-fio); }
+    .grandes li { padding: var(--e-6) 0; border-bottom: 1px solid var(--cor-noite-fio); display: grid; grid-template-columns: 5.25rem 1fr; gap: 0 var(--e-4); grid-template-rows: auto 1fr; align-items: start; }
+    .grandes b { grid-row: span 2; font: 500 4rem/.9 var(--fonte-titulo); color: var(--rosa); }
+    .grandes p { color: #D3D6E4; font-size: var(--t-pequeno); line-height: 1.55; margin-top: 2px; }
+    .mais { margin-top: var(--e-8); max-width: 74ch; color: #D3D6E4; }
+    .mais strong { color: #fff; font-weight: 600; }
 
-    .proximo { position: fixed; right: max(24px, (100vw - 1180px) / 2); bottom: 32px; z-index: 2; display: inline-flex; align-items: center; gap: var(--e-2); min-height: 48px; padding: 0 var(--e-6); border: 1px solid rgb(242 243 247 / .5); border-radius: var(--raio-botao); background: rgb(10 13 36 / .7); color: var(--cor-papel); font: 700 var(--t-pequeno)/1 var(--fonte-texto); cursor: pointer; transition: background-color var(--d-estado), opacity 300ms, translate 300ms var(--ease-saida); }
-    .proximo::after { content: "↓"; font-size: 1.125rem; transition: translate var(--d-estado); }
-    .proximo:hover { background: var(--cor-acento); border-color: var(--cor-acento); }
-    .proximo:hover::after { translate: 0 3px; }
-    .proximo:focus-visible { outline: 3px solid var(--cor-papel); outline-offset: 3px; }
-    .pos .proximo { opacity: 0; translate: 0 16px; pointer-events: none; visibility: hidden; }
-    .aviso { position: absolute; left: var(--e-4); top: var(--e-3); z-index: 2; margin: 0; max-width: calc(100% - 32px); font-size: var(--t-rotulo); line-height: 1.3; background: rgb(255 255 255 / .9); color: var(--cor-texto); padding: var(--e-1) var(--e-2); border-radius: var(--raio); }
+    /* 5. Base legal */
+    .leis { display: grid; }
+    .leis li { padding: var(--e-4) 0; border-top: 1px solid var(--cor-fio); color: var(--cor-texto-suave); }
+    .leis li:last-child { border-bottom: 1px solid var(--cor-fio); }
+    .leis b { display: block; font: 600 1.25rem/1.35 var(--fonte-titulo); color: var(--cor-marinho); }
+    .arremate { margin-top: var(--e-6); font-weight: 600; color: var(--cor-marinho); }
 
-    /* Dobras de compra: fundo próprio, cobrem o palco. Entram em cascata quando chegam à tela. */
-    .dobra { position: relative; min-height: 100vh; min-height: 100svh; display: grid; align-content: center; padding: var(--e-16) var(--e-6); background: rgb(10 13 36 / .8); scroll-margin-top: 0; overflow-x: clip; }
-    .dobra.papel { background: rgb(20 24 54 / .78); }
-    .dobra .miolo { width: min(100%, 1180px); margin-inline: auto; display: grid; gap: var(--e-12) var(--e-24); }
-    .dobra .miolo > * { min-width: 0; }
-    .entra { opacity: 0; transform: translateY(20px); transition: opacity 350ms var(--ease-saida), transform 400ms var(--ease-saida); }
-    .vista .entra { opacity: 1; transform: none; }
-    .vista .entra:nth-child(2) { transition-delay: 100ms; } .vista .entra:nth-child(3) { transition-delay: 200ms; }
-    .dobra h2 { font-size: clamp(2.25rem, 1.2rem + 3.4vw, 4rem); line-height: 1; margin-bottom: var(--e-6); }
-    .recebe h2, #compra h2 { font-size: clamp(2rem, 1.2rem + 2.6vw, 3.25rem); line-height: 1.02; }
-    .dobra p { margin: 0 0 var(--e-4); max-width: 60ch; }
-    .dobra .lead { font: 400 1.25rem/1.45 var(--fonte-titulo); letter-spacing: -0.01em; }
-    .dobra a:not(.botao) { color: inherit; text-underline-offset: .2em; }
-    .dobra :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
-    mark { background: #FFE9A8; color: var(--cor-texto); font: 700 var(--t-rotulo)/1.4 var(--fonte-texto); letter-spacing: .04em; padding: 1px 6px; border-radius: var(--raio); white-space: nowrap; }
+    /* 6. Público */
+    .publico li { position: relative; padding: var(--e-3) 0 var(--e-3) var(--e-8); border-top: 1px solid var(--cor-fio); font-weight: 500; color: var(--cor-marinho); }
+    .publico li:last-child { border-bottom: 1px solid var(--cor-fio); }
+    .publico li::before, .leva li::before { content: ""; position: absolute; left: 2px; top: 1.15em; width: 13px; height: 7px; border: solid var(--cor-acento); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
 
-    .miolo > .comparar { grid-column: 1 / -1; }
-    blockquote { margin: 0; padding-left: var(--e-6); border-left: 3px solid var(--cor-acento); font: 600 clamp(1.5rem, 1.1rem + 1.6vw, 2.5rem)/1.3 var(--fonte-titulo); letter-spacing: -0.03em; }
-    blockquote footer { margin-top: var(--e-4); font: 700 var(--t-rotulo)/1.4 var(--fonte-texto); letter-spacing: .14em; text-transform: uppercase; color: var(--cor-noite-suave); }
-    .comparar { width: 100%; border-collapse: collapse; font-size: var(--t-corpo); }
-    .comparar th, .comparar td { text-align: left; vertical-align: top; padding: var(--e-4); border-bottom: 1px solid var(--cor-noite-fio); }
-    .comparar thead th { font-size: var(--t-rotulo); letter-spacing: .14em; text-transform: uppercase; color: var(--cor-noite-suave); }
-    .comparar tbody th { font-weight: 500; color: var(--cor-noite-suave); width: 22%; }
-    .comparar td:last-child, .comparar thead th:last-child { background: var(--cor-marinho); color: var(--cor-papel); font-weight: 700; }
-    .comparar thead th:last-child { color: var(--cor-papel); border-top: 3px solid var(--cor-acento); }
+    /* Conceito */
+    .conceito { padding-block: clamp(56px, 7vw, 88px); text-align: center; }
+    .conceito p { max-width: 26ch; margin-inline: auto; font: 500 clamp(1.625rem, 1.2rem + 1.9vw, 2.625rem)/1.22 var(--fonte-titulo); letter-spacing: -0.015em; text-wrap: balance; }
+    .conceito em { color: var(--rosa); }
 
-    .listas { display: grid; gap: var(--e-6); }
-    .nota-rodape { color: var(--cor-noite-suave); font-size: var(--t-pequeno); }
-    .listas h3 { font: 700 1.375rem/1.2 var(--fonte-titulo); letter-spacing: -0.02em; margin: 0 0 var(--e-4); }
-    .listas ul, .recebe ul { list-style: none; margin: 0; padding: 0; }
-    .listas li, .recebe li { position: relative; padding: var(--e-3) 0 var(--e-3) var(--e-8); border-top: 1px solid var(--cor-noite-fio); }
-    .listas li::before, .recebe li::before { content: ""; position: absolute; left: 0; top: 1.15em; width: 14px; height: 3px; background: var(--cor-acento); }
-    .listas .nao li::before { content: "×"; top: .5em; width: auto; height: auto; background: none; font-weight: 700; font-size: 1.25rem; line-height: 1.6; }
-    .listas .nao li { color: var(--cor-noite-suave); }
+    /* 7. Marca */
+    .marca .logo { width: min(100%, 340px); }
+    .marca .texto2 { max-width: 62ch; }
+    .marca .texto2 h2 { margin-bottom: var(--e-2); }
 
-    /* Foto do guia em moldura 3D que inclina com o ponteiro. A caixa da foto tem 116%: a faixa de baixo fica fora. */
-    .moldura { perspective: 1200px; }
-    .moldura div { aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--raio); transform: rotateY(calc(10deg + var(--ry))) rotateX(calc(2deg + var(--rx))); transition: transform 500ms var(--ease-saida); box-shadow: -1px 0 0 #2A3066, -2px 0 0 #141836, -3px 0 0 #2A3066, -4px 0 0 #141836, 0 28px 48px rgb(0 0 0 / .55); }
-    .moldura img { display: block; width: 100%; height: 116%; object-fit: cover; object-position: 50% 0; }
-    .preco { font: 800 clamp(2.5rem, 1.6rem + 3vw, 4rem)/1 var(--fonte-titulo); letter-spacing: -0.04em; margin: var(--e-8) 0 var(--e-2); }
-    .preco + p { color: var(--cor-noite-suave); font-size: var(--t-pequeno); margin-bottom: var(--e-6); }
+    /* 8. Oferta */
+    .leva li { position: relative; padding: var(--e-2) 0 var(--e-2) var(--e-8); }
+    .leva li::before { top: 1.05em; border-color: var(--rosa); }
+    .oferta .texto2 { margin-bottom: var(--e-8); }
+    .cartao { background: #fff; color: var(--cor-texto); border-top: 4px solid var(--cor-acento); padding: var(--e-8); display: grid; grid-template-columns: 1fr; gap: var(--e-6); align-items: center; box-shadow: 0 24px 56px rgb(0 0 0 / .35); }
+    .cartao > img { width: 132px; box-shadow: 0 10px 24px rgb(10 13 36 / .3); }
+    .cartao .rotulo { color: var(--cor-acento); }
+    .cartao .de { margin-top: var(--e-2); color: var(--cor-texto-suave); }
+    .cartao .valor { font: 600 clamp(2.75rem, 2rem + 2.4vw, 3.75rem)/1.1 var(--fonte-titulo); color: var(--cor-marinho); margin-top: var(--e-1); }
+    .cartao .botao { width: 100%; margin-top: var(--e-6); }
+    .cartao small { display: block; margin-top: var(--e-3); font-size: var(--t-pequeno); color: var(--cor-texto-suave); }
 
-
-    .passos { list-style: none; margin: var(--e-8) 0 0; padding: 0; counter-reset: p; }
-    .passos li { counter-increment: p; display: grid; grid-template-columns: 3.5rem 1fr; align-items: center; padding: var(--e-4) 0; border-top: 1px solid var(--cor-noite-fio); font-family: var(--fonte-titulo); font-size: 1.125rem; }
-    .passos li::before { content: "0" counter(p); font: 800 1.75rem/1 var(--fonte-titulo); color: transparent; -webkit-text-stroke: 1px var(--cor-papel); }
-    .ficha { background: var(--cor-painel); border: 1px solid var(--cor-noite-fio); border-top: 3px solid var(--cor-acento); padding: var(--e-8); box-shadow: 0 16px 32px rgb(0 0 0 / .45); }
-    .ficha .campo { display: grid; gap: var(--e-1); margin-bottom: var(--e-4); }
-    .ficha label { font-weight: 700; font-size: var(--t-pequeno); }
-    .ficha input:not([type=checkbox]), .ficha select { width: 100%; min-height: 48px; padding: 0 var(--e-3); border: 1px solid var(--cor-noite-suave); border-radius: var(--raio); background: var(--cor-noite); color: var(--cor-papel); font: 400 1rem/1 var(--fonte-texto); }
-    .ficha :is(input, select):focus-visible { outline: 3px solid var(--cor-papel); outline-offset: 1px; }
-    .ficha [aria-invalid=true] { border-color: var(--cor-tinta); border-width: 2px; }
-    .ficha small { font-size: var(--t-pequeno); color: var(--cor-noite-suave); }
-    .ficha .erro { color: var(--cor-tinta); font-weight: 700; }
-    .ficha .erro:empty { display: none; }
-    .ficha .aceite { display: flex; gap: var(--e-3); align-items: flex-start; font-weight: 400; margin-top: var(--e-4); }
-    .ficha .aceite input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--cor-acento); }
-    .ficha .botao { width: 100%; justify-content: center; border: 0; cursor: pointer; margin-top: var(--e-6); }
-    .ficha .botao:focus-visible { outline-color: var(--cor-papel); }
-    .ficha [role=status] { margin: var(--e-4) 0 0; font-weight: 700; }
+    /* 9. Formulário */
+    .resumo { display: flex; gap: var(--e-4); align-items: center; margin-top: var(--e-8); padding-top: var(--e-6); border-top: 1px solid var(--cor-fio); max-width: 420px; font-size: var(--t-pequeno); line-height: 1.5; color: var(--cor-texto-suave); }
+    .resumo img { width: 76px; box-shadow: 0 6px 16px rgb(10 13 36 / .25); }
+    .resumo b { display: block; color: var(--cor-marinho); font-size: 1rem; }
+    .ficha { background: #fff; border-top: 4px solid var(--cor-marinho); padding: clamp(24px, 4vw, 40px); box-shadow: var(--sombra-papel); }
+    .campo { display: grid; gap: 6px; margin-bottom: 20px; }
+    .campo label { font-weight: 600; font-size: var(--t-pequeno); color: var(--cor-marinho); }
+    .campo :is(input, select) { width: 100%; min-height: 50px; padding: 0 14px; border: 1px solid var(--cor-borda-campo); border-radius: var(--raio); background: #fff; color: var(--cor-texto); font: 400 1rem/1.2 var(--fonte-texto); }
+    .campo input::placeholder { color: #6B6F82; opacity: 1; }
+    .campo :is(input, select):focus-visible { outline-offset: 1px; }
+    .campo [aria-invalid=true] { border: 2px solid var(--cor-acento); }
+    .erro { color: var(--cor-acento-hover); font-size: var(--t-pequeno); font-weight: 600; line-height: 1.4; }
+    .erro:empty { display: none; }
+    .aceite { display: flex; gap: var(--e-3); align-items: flex-start; font-size: var(--t-pequeno); line-height: 1.5; }
+    .aceite input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--cor-marinho); }
+    .aceite i { font-style: normal; color: var(--cor-texto-suave); }
+    .dados { margin-top: 20px; font-size: .875rem; line-height: 1.55; color: var(--cor-texto-suave); }
+    .ficha .botao { width: 100%; margin-top: var(--e-6); }
+    .ficha .botao[disabled] { opacity: .65; cursor: progress; }
+    .ficha [role=status] { margin-top: var(--e-4); font-weight: 600; font-size: var(--t-pequeno); text-align: center; }
     .ficha [role=status]:empty { display: none; }
 
-    .faq details { border-top: 1px solid var(--cor-noite-fio); }
-    .faq details:last-child { border-bottom: 1px solid var(--cor-noite-fio); }
-    .faq summary { display: flex; gap: var(--e-4); align-items: center; min-height: 64px; padding: var(--e-4) 0; cursor: pointer; list-style: none; font: 600 1.25rem/1.25 var(--fonte-titulo); letter-spacing: -0.02em; }
+    /* 10. Perguntas */
+    .faq details { border-top: 1px solid var(--cor-fio); }
+    .faq details:last-child { border-bottom: 1px solid var(--cor-fio); }
+    .faq summary { display: flex; gap: var(--e-4); align-items: center; justify-content: space-between; min-height: 64px; padding: var(--e-4) 0; cursor: pointer; list-style: none; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; flex: none; margin-left: auto; font: 400 1.75rem/1 var(--fonte-titulo); color: var(--cor-tinta); transition: rotate 300ms var(--ease-saida); }
+    .faq summary::after { content: "+"; flex: none; font: 400 1.75rem/1 var(--fonte-titulo); color: var(--cor-acento); transition: rotate 200ms; }
     .faq details[open] summary::after { rotate: 45deg; }
-    .faq details p { padding-bottom: var(--e-6); animation: abrir 350ms var(--ease-saida); }
-    @keyframes abrir { from { opacity: 0; transform: translateY(-8px); } }
+    .faq details p { padding-bottom: var(--e-6); max-width: 64ch; color: var(--cor-texto-suave); }
 
-    /* Dobras de venda, V3: a foto de fundo continua trocando, títulos entram palavra por palavra e cada dobra tem um gesto próprio. */
-    .pal { display: inline-block; opacity: 0; transform: translateY(.5em); transition: opacity 400ms var(--ease-saida), transform 500ms var(--ease-saida); transition-delay: calc(var(--k) * 45ms); }
-    .vista .pal { opacity: 1; transform: none; }
-    /* Listas numeradas entram em cascata */
-    .vista :is(.args, .passos) li { opacity: 1; transform: none; }
-    .vista :is(.args, .passos) li:nth-child(1) { transition-delay: 200ms, 200ms, 0s; }
-    .vista :is(.args, .passos) li:nth-child(2) { transition-delay: 350ms, 350ms, 0s; }
-    .vista :is(.args, .passos) li:nth-child(3) { transition-delay: 500ms, 500ms, 0s; }
-    /* Para quem: duas fichas que entram pelos lados; os vistos são desenhados um a um */
-    .listas > div { padding: var(--e-8); border: 1px solid var(--cor-noite-fio); background: rgb(10 13 36 / .72); opacity: 0; transition: opacity 500ms var(--ease-saida), transform 700ms var(--ease-saida); }
-    .listas .sim { border-top: 3px solid var(--cor-acento); transform: translateX(-40px) rotate(-2deg); }
-    .listas .nao { border-style: dashed; transform: translateX(40px) rotate(2deg); transition-delay: 120ms; }
-    .vista .listas > div { opacity: 1; transform: none; }
-    .listas .sim li::before { top: .95em; height: 8px; background: none; border: solid var(--cor-acento); border-width: 0 0 3px 3px; transform: rotate(-45deg) scale(0); transition: transform 350ms var(--ease-saida) 500ms; }
-    .listas .sim li:nth-child(2)::before { transition-delay: 650ms; }
-    .listas .sim li:nth-child(3)::before { transition-delay: 800ms; }
-    .vista .sim li::before { transform: rotate(-45deg); }
-    .sim li b { background: linear-gradient(var(--cor-acento), var(--cor-acento)) 0 100% / 0 2px no-repeat; transition: background-size 300ms var(--ease-saida); }
-    .sim li:hover b { background-size: 100% 2px; }
-    /* Compra: o livro flutua ao lado do formulário */
-    /* Vitrine: livro maior e mais grosso, sob um foco de luz, com sombra no chão e a ficha do que ele traz ao lado */
-    .vitrine { display: grid; grid-template-columns: 300px 1fr; gap: var(--e-4); align-items: center; margin: var(--e-16) 0 var(--e-32); }
-    /* O conjunto (livro, páginas e luz) se reflete no chão, como foto de produto. Onde o navegador não reflete, fica a sombra do próprio livro. */
-    .guia3d.solto { position: relative; right: auto; bottom: auto; --w: 210px; -webkit-box-reflect: below 10px linear-gradient(rgb(0 0 0 / 0) 58%, rgb(0 0 0 / .3)); }
-    .solto::before { content: ""; position: absolute; inset: -30% -55%; background: radial-gradient(closest-side, rgb(242 243 247 / .16), rgb(242 243 247 / 0)); pointer-events: none; }
-    .solto .livro { --z: 17px; animation: flutuar 6s ease-in-out infinite alternate; }
-    @keyframes flutuar { from { translate: 0 0; rotate: y -5deg; } to { translate: 0 -10px; rotate: y 8deg; } }
-    /* Duas páginas internas saem de trás do livro em leque */
-    .folha { position: absolute; inset: 5% 0 5% 22%; background: linear-gradient(var(--cor-acento) 0 0) 0 0 / 100% 9% no-repeat, repeating-linear-gradient(180deg, rgb(242 243 247 / 0) 0 11px, rgb(242 243 247 / .2) 11px 14px) 50% 62% / 76% 64% no-repeat, var(--cor-noite); border: 1px solid var(--cor-noite-fio); box-shadow: 0 12px 24px rgb(0 0 0 / .45); transform-origin: 0 100%; transition: transform 900ms var(--ease-saida) 500ms; }
-    .vista .f1 { transform: rotate(7deg) translateX(14px); }
-    .vista .f2 { transform: rotate(14deg) translateX(16px); }
-    .vitrine:hover .f1 { transform: rotate(9deg) translateX(18px); transition-delay: 0s; transition-duration: 400ms; }
-    .vitrine:hover .f2 { transform: rotate(18deg) translateX(22px); transition-delay: 0s; transition-duration: 400ms; }
-    .specs { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--e-4); }
-    .specs li { display: flex; align-items: center; gap: var(--e-3); font-size: var(--t-rotulo); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-    .specs li::before { content: ""; flex: none; width: 24px; height: 2px; background: var(--cor-acento); transform: scaleX(0); transform-origin: 0 50%; transition: transform 500ms var(--ease-saida) 700ms; }
-    .specs li:nth-child(2)::before { transition-delay: 850ms; }
-    .specs li:nth-child(3)::before { transition-delay: 1000ms; }
-    .vista .specs li::before { transform: none; }
-    /* Perguntas: numeradas, com abertura suave onde o navegador permite */
-    .faq { counter-reset: q; interpolate-size: allow-keywords; }
-    .faq summary { transition: padding-left 250ms var(--ease-saida); }
-    .faq summary::before { counter-increment: q; content: "0" counter(q); flex: none; width: 2.25rem; font: 800 1rem/1 var(--fonte-titulo); color: var(--cor-noite-suave); transition: color 250ms; }
-    .faq summary:hover, .faq summary:active { padding-left: var(--e-2); }
-    .faq summary:hover::before, .faq details[open] summary::before { color: var(--cor-tinta); }
-    .faq details::details-content { block-size: 0; overflow: clip; transition: block-size 350ms var(--ease-saida), content-visibility 350ms allow-discrete; }
-    .faq details[open]::details-content { block-size: auto; }
-    .faq details p { padding-left: calc(2.25rem + var(--e-4)); }
+    footer { background: var(--cor-noite); color: var(--cor-papel); padding-block: var(--e-12); }
+    footer .miolo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e-8); }
+    footer img { width: 200px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: var(--e-3); }
+    footer a { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--e-6); border: 1px solid var(--cor-noite-suave); border-radius: var(--raio-botao); font-weight: 600; font-size: var(--t-pequeno); text-decoration: none; }
+    footer a:hover { background: var(--cor-papel); color: var(--cor-noite); }
 
-    /* Acabamento: grão de filme sobre a página, luz que segue o ponteiro (desktop), linha de progresso no topo e seta do hero convidando a rolar. */
-    body::before { content: ""; position: fixed; inset: 0; z-index: 2; pointer-events: none; opacity: .06; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
-    .fio { position: fixed; inset: 0 0 auto; z-index: 4; height: 3px; background: var(--cor-acento); transform: scaleX(var(--prog, 0)); transform-origin: 0 50%; }
-    #c0 .pal { opacity: 1; transform: none; animation: sobe 600ms var(--ease-saida) both; animation-delay: calc(150ms + var(--k) * 70ms); }
-    body:not(.fora-hero) .proximo::after { animation: cutuca 1.6s ease-in-out infinite; }
-    @keyframes cutuca { 50% { translate: 0 4px; } }
-    @media (hover: hover) and (min-width: 900px) {
-      body::after { content: ""; position: fixed; inset: 0; z-index: 2; pointer-events: none; background: radial-gradient(460px circle at var(--mx, 70%) var(--my, 30%), rgb(242 243 247 / .07), rgb(242 243 247 / 0)); }
+    /* CTA fixo: aparece depois do topo e some no formulário e na oferta */
+    .fixo { position: fixed; z-index: 5; inset: auto 0 0; padding: var(--e-2) var(--e-4) max(var(--e-3), env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--cor-fio); translate: 0 110%; visibility: hidden; transition: translate 300ms var(--ease-saida), visibility 300ms; }
+    .fixo.on { translate: 0; visibility: visible; }
+    .fixo .botao { width: 100%; min-height: 48px; }
+    .fixo img { display: none; }
+
+    [hidden] { display: none !important; }
+
+    @media (min-width: 640px) {
+      .cartao { grid-template-columns: 132px 1fr; }
+      .grandes { grid-template-columns: 1fr 1fr; column-gap: var(--e-12); }
     }
-
-    /* Fora das cenas: trilho e guia saem; no celular entra a barra de compra (menos sobre o formulário). */
-    .barra { position: fixed; inset: auto 0 0; z-index: 3; display: none; padding: var(--e-2) var(--e-4) max(var(--e-3), env(safe-area-inset-bottom)); background: var(--cor-noite); border-top: 1px solid var(--cor-noite-fio); translate: 0 110%; transition: translate 400ms var(--ease-saida); }
-    .barra p { margin: 0 0 var(--e-1); text-align: center; font-size: var(--t-rotulo); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--cor-noite-suave); }
-    .barra .botao { width: 100%; justify-content: center; min-height: 48px; }
-    .fora-hero:not(.na-compra) .barra { translate: 0; }
-    .topo { position: fixed; top: var(--e-4); right: max(24px, (100vw - 1180px) / 2); z-index: 3; display: none; align-items: center; gap: var(--e-4); padding: var(--e-1) var(--e-1) var(--e-1) var(--e-6); border-radius: var(--raio-botao); background: rgb(10 13 36 / .88); border: 1px solid var(--cor-noite-fio); font: 700 1rem/1 var(--fonte-titulo); opacity: 0; translate: 0 -12px; pointer-events: none; transition: opacity 300ms, translate 300ms var(--ease-saida); }
-    .topo .botao { min-height: 44px; padding: 0 var(--e-6); font-size: var(--t-pequeno); }
-    .fora-hero:not(.na-compra) .topo { opacity: 1; translate: 0; pointer-events: auto; }
-
     @media (min-width: 900px) {
-      .topo { display: flex; }
-      .dobra .miolo.dois { grid-template-columns: 5fr 7fr; align-items: start; }
-      .dobra .miolo.meio { grid-template-columns: 1fr 1fr; align-items: center; }
+      .hero .duas { grid-template-columns: 1.25fr 1fr; gap: 64px; }
+      .duas2 { display: grid; grid-template-columns: 5fr 7fr; gap: 80px; align-items: start; }
+      .duas2 .cab { margin-bottom: 0; }
+      .cola { position: sticky; top: 104px; }
+      .grandes { grid-template-columns: repeat(3, 1fr); }
+      .alerta .miolo { grid-template-columns: 1fr 1fr; gap: 0; align-items: stretch; }
+      .alerta p:first-child { padding-right: 64px; }
+      .alerta p + p { padding: 0 0 0 64px; border-top: 0; border-left: 1px solid rgb(242 243 247 / .28); }
+      .leis { grid-template-columns: 1fr 1fr; column-gap: 48px; }
+      .leis li:nth-last-child(2) { border-bottom: 1px solid var(--cor-fio); }
+      #base-legal .miolo { position: relative; }
+      .arremate { position: absolute; right: 0; bottom: 0; width: calc(50% - 24px); height: 80px; margin: 0; display: flex; align-items: center; }
+      .marca .duas2 { align-items: center; }
+      .oferta .duas2 { grid-template-columns: 1fr 1fr; align-items: center; gap: 72px; }
+      .fixo { inset: 0 0 auto; padding: var(--e-2) 0; border: 0; border-bottom: 1px solid var(--cor-fio); translate: 0 -110%; }
+      .fixo .miolo { display: flex; justify-content: space-between; align-items: center; }
+      .fixo img { display: block; width: 150px; }
+      .fixo .botao { width: auto; min-height: 44px; padding-block: 8px; font-size: var(--t-pequeno); }
     }
-    @media (max-width: 899px) {
-      /* Celular: o rodapé fixo (trilho + botão de compra) tem cerca de 112px. A cena reserva esse espaço e cabe em telas a partir de 600px de altura. */
-      .cena { align-items: start; padding-block: var(--e-12) var(--e-32); }
-      #c0 { padding-block: var(--e-24) var(--e-16); }
-      h1, .cena h2, .itens { margin-bottom: var(--e-4); }
-      .texto > :last-child { margin-bottom: 0; }
-      /* No celular cada foto pode ter zoom e ponto de fuga próprios (--dem, --pm, --oym), para o assunto cair na faixa livre acima do rodapé. */
-      .palco img { --s0: var(--dem, var(--de, 1)); --s: var(--pm, var(--para, 1.06)); object-position: var(--xm, 62%) 40%; transform-origin: 50% var(--oym, var(--oy, 30%)); }
-      .palco::after { background: linear-gradient(180deg, rgb(10 13 36) 0 34%, rgb(10 13 36 / .95) 40% 56%, rgb(10 13 36 / 0) 84%); }   /* topo opaco: esconde a borda de cima da foto da cena 1, que desce no celular */
-      .n { font-size: 3.5rem; margin-bottom: var(--e-2); }
-      .itens li { font-size: var(--t-pequeno); }
-      .m { display: inline; } .d { display: none; }
-      .texto p { font-size: 1.0625rem; margin-bottom: var(--e-4); }
-      .dobra { padding-block: var(--e-16) var(--e-24); }
-      .barra { display: block; }
-      .proximo, .barra p { display: none; }
-      .fora-hero:not(.pos) .barra { border-top-color: transparent; }
-      .comparar th, .comparar td { padding: var(--e-3) var(--e-2); font-size: var(--t-pequeno); }
-      .ficha { padding: var(--e-6) var(--e-4); }
-      .faq { padding-bottom: var(--e-32); }
-      .dobra .miolo { gap: var(--e-8); }
-      .palco3d { width: min(100%, 260px); }
-      .listas > div { padding: var(--e-6) var(--e-4); }
-      .vitrine { display: none; }
+    @media (min-width: 900px) and (max-height: 780px) {
+      .hero { padding-top: 20px; padding-bottom: 48px; }
+      .hero .logo { width: 156px; }
+      .hero .duas { margin-top: 20px; }
+      .hero h1 { font-size: clamp(2.125rem, 1.2rem + 1.9vw, 2.75rem); }
+      .hero .rotulo { margin-bottom: var(--e-2); }
+      .hero .lead { margin-top: var(--e-4); font-size: 1.0625rem; }
+      .hero .nums, .hero .compra { margin-top: 20px; }
+      .livro3d { width: 330px; }
     }
-    /* Preço de/por: o valor anterior riscado acima do atual */
-    .preco .de { display: block; margin-bottom: var(--e-2); font: 600 1.375rem/1.2 var(--fonte-texto); letter-spacing: 0; color: var(--cor-noite-suave); }
-    .preco s, .topo s { text-decoration-color: var(--cor-tinta); text-decoration-thickness: 2px; }
-    .topo s { margin-right: var(--e-2); font-size: var(--t-pequeno); font-weight: 500; color: var(--cor-noite-suave); }
-    #c0 .texto p.preco { font: 800 clamp(2.25rem, 1.6rem + 2vw, 3.25rem)/1 var(--fonte-titulo); letter-spacing: -0.04em; margin: 0 0 var(--e-4); }
-    /* Linha acima do título em corpo pequeno: libera espaço para o botão não encostar no trilho dos passos */
-    #c0 .texto p.rotulo { font: 700 var(--t-rotulo)/1.4 var(--fonte-texto); letter-spacing: .1em; margin-bottom: var(--e-4); }
-    .recebe p.preco { margin-top: var(--e-6); }
-    /* Notebook: cada passo cabe inteiro em telas baixas */
-    @media (min-width: 900px) and (max-height: 860px) {
-      .cena:not(#c0) { padding-block: 40px; }
-      .cena .n { font-size: clamp(4rem, 14vh, 7rem); margin-bottom: var(--e-3); }
-      .cena h2 { font-size: clamp(2.25rem, 7.5vh, 3.75rem); margin-bottom: var(--e-4); }
-      .cena:not(#c0) .texto p { margin-bottom: var(--e-4); }
-      .cena .itens { margin-bottom: var(--e-4); }
-    }
-    /* Para quem: duas fichas lado a lado. Frase: faixa curta com o botão. */
-    #para-quem .miolo { gap: var(--e-6); }
-    #para-quem h2 { max-width: none; }
-    .frase { min-height: 0; padding-block: 112px; }
-    .frase .miolo { justify-items: center; text-align: center; gap: var(--e-8); }
-    .frase blockquote { max-width: 24ch; padding: 0; border: 0; text-wrap: balance; font-size: clamp(1.75rem, 1.2rem + 2.4vw, 3.25rem); line-height: 1.15; }
-    @media (min-width: 900px) { #para-quem .listas { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 899px) { .frase { padding-block: var(--e-16); } }
-    /* Logo no topo e rodapé */
-    #c0 { position: relative; }
-    .marca { position: absolute; top: var(--e-6); left: max(24px, (100vw - 1180px) / 2); width: 190px; height: auto; }
-    .rodape { position: relative; z-index: 1; padding: var(--e-12) var(--e-6); background: var(--cor-noite); border-top: 3px solid var(--cor-acento); }
-    .rodape > div { width: min(100%, 1180px); margin-inline: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e-8); }
-    .rodape img { display: block; width: 220px; height: auto; }
-    .rodape nav { display: flex; flex-wrap: wrap; gap: var(--e-3); }
-    .rodape a { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--e-6); border: 1px solid var(--cor-noite-suave); border-radius: var(--raio-botao); color: var(--cor-papel); font: 700 1rem/1 var(--fonte-texto); text-decoration: none; transition: background-color var(--d-estado), color var(--d-estado); }
-    .rodape a:hover { background: var(--cor-papel); color: var(--cor-noite); }
-    .rodape a:focus-visible { outline: 3px solid var(--cor-papel); outline-offset: 3px; }
-    @media (min-width: 900px) { #c0 { padding-top: 96px; padding-bottom: 80px; } }
-    @media (max-width: 899px) {
-      .marca { width: 160px; }
-      .faq { padding-bottom: 0; }
-      .rodape { padding-bottom: 128px; }   /* espaço da barra fixa de compra */
-      .rodape > div { flex-direction: column; align-items: stretch; gap: var(--e-6); }
-      .rodape nav { flex-direction: column; }
-    }
-    /* Capa real do e-book (página 1 do PDF) nos livros em 3D */
-    .livro .capa.real { padding: 0; background: var(--cor-marinho); }
-    .capa.real img { display: block; width: 100%; height: 100%; object-fit: cover; }
-    .capa.real::before { display: none; }
-    /* Título do topo um pouco menor no computador, para o preço e o botão caberem na primeira tela */
-    @media (min-width: 900px) { #c0 h1 { font-size: clamp(2.75rem, 1.2rem + 3.4vw, 4.5rem); } }
-    /* Celular: os 7 passos viram uma lista compacta numa tela só; no computador continuam as 7 telas cheias. */
-    .compacto .cena:not(#c0) { display: none; }
-    .compacto #c0 { padding-bottom: var(--e-24); }
-    .passos-m .lista { margin-top: var(--e-4); border-bottom: 1px solid var(--cor-noite-fio); }
-    .passos-m details { border-top: 1px solid var(--cor-noite-fio); }
-    .passos-m summary { display: grid; grid-template-columns: 2.75rem 1fr auto; align-items: center; gap: var(--e-3); min-height: 60px; padding: var(--e-3) 0; cursor: pointer; list-style: none; font: 700 1.0625rem/1.25 var(--fonte-titulo); letter-spacing: -0.01em; -webkit-tap-highlight-color: transparent; }
-    .passos-m summary::-webkit-details-marker { display: none; }
-    .passos-m summary .num { font: 800 1.5rem/1 var(--fonte-titulo); color: transparent; -webkit-text-stroke: 1px var(--cor-papel); }
-    .passos-m summary::after { content: "+"; font: 400 1.5rem/1 var(--fonte-titulo); color: var(--cor-tinta); transition: rotate 300ms var(--ease-saida); }
-    .passos-m details[open] summary::after { rotate: 45deg; }
-    .passos-m details[open] summary .num { color: var(--cor-acento); -webkit-text-stroke-color: var(--cor-acento); }
-    .passos-m summary:focus-visible { outline: 3px solid var(--cor-papel); outline-offset: 2px; }
-    .passos-m .corpo { padding: 0 0 var(--e-4) calc(2.75rem + var(--e-3)); }
-    .passos-m .corpo p { margin: 0 0 var(--e-3); font-size: var(--t-pequeno); color: var(--cor-noite-suave); max-width: none; }
-    .passos-m .corpo ul { list-style: none; margin: 0 0 var(--e-3); padding: 0; }
-    .passos-m .corpo li { position: relative; padding: var(--e-1) 0 var(--e-1) var(--e-6); font-size: var(--t-pequeno); }
-    .passos-m .corpo li::before { content: ""; position: absolute; left: 0; top: .8em; width: 12px; height: 3px; background: var(--cor-acento); }
-    .passos-m .botao { margin-top: var(--e-6); }
-    @media (max-width: 899px) {
-      body:has(.aviso:not([hidden])) #c0 { padding-top: 120px; }
-      #c0 .nota { text-shadow: 0 1px 8px rgb(10 13 36 / .9); color: var(--cor-papel); }
-    }
-    @media (max-width: 899px) and (max-height: 700px) { .n { font-size: 2.5rem; } h1 { font-size: 2.5rem; } .cena h2 { font-size: 2rem; } }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .palco img, .palco img.on { transition: none; transform: scale(var(--s)); }
-      .texto > * { transition: none; transform: none; opacity: 1; }
-      .livro { transform: rotateX(5deg) rotateY(-26deg); }
-      .entra, .moldura div { transition: none; transform: none; opacity: 1; }
-      .faq details p { animation: none; }
-      .pal, .args li, .passos li, .listas > div, .tarjas i, .args li::after, .pilha::before, .pilha::after, .listas .sim li::before { transition: none; }
-      .pal, .args li, .passos li, .listas > div { opacity: 1; transform: none; }
-      .listas .sim li::before { transform: rotate(-45deg); }
-      .folha, .botao::after { transition: none; }
-      #c0 .pal, h1 u, body:not(.fora-hero) .proximo::after { animation: none; }
-      .specs li::before { transition: none; transform: none; }
-      .faq details::details-content { transition: none; }
-    }
+    @media (max-width: 899px) { .curvas-topo { width: 560px; right: -300px; bottom: -110px; } .marca .logo { width: 240px; } .duas2 > * + * { margin-top: var(--e-8); } .duas2 .cab { margin-bottom: 0; } footer { padding-bottom: 112px; } .hero .livro3d { order: 0; } .compra .botao { width: 100%; } }
+    @media (max-width: 480px) { .nums { gap: var(--e-4); justify-content: space-between; flex-wrap: nowrap; } .nums li + li { padding-left: var(--e-4); } .nums li { font-size: .8125rem; } .nums b { font-size: 2rem; } footer nav, footer a { width: 100%; } .hero .duas, .hero .miolo { margin-top: 0; } .hero .duas { margin-top: var(--e-8); } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
   </style>
 </head>
 <body>
-  <div class="palco" aria-hidden="true"></div>
-  <i class="fio" aria-hidden="true"></i>
-  <main>
-    <section class="cena vista" id="c0">
-      <img class="marca" src="assets/logo-branca.webp" width="600" height="152" alt="Legal Ética by LegalControl">
-      <div class="texto">
-        <p class="rotulo">E-book · 7 passos para organizar o tratamento de denúncias</p>
-        <h1>Sua empresa sabe o que fazer com <u>uma denúncia?</u></h1>
-        <p><span class="d">O Guia visual do canal de denúncias mostra o que fazer primeiro, o que evitar, quem envolver e o que registrar, do recebimento à conclusão. E traz um checklist para avaliar a sua empresa.</span><span class="m">O Guia visual do canal de denúncias mostra o que fazer primeiro, o que evitar e o que registrar. E traz um checklist para avaliar a sua empresa.</span></p>
-        <p class="nota">Escrito por especialistas da Legal Ética.</p>
-        <p class="preco"><span class="de">De <s>R$ 27,90</s> por</span> R$ 7,90</p>
-        <a class="botao" href="#compra">Comprar o guia por R$ 7,90</a>
-      </div>
-    </section>
-
-    <div class="venda">
-    <section class="dobra papel" id="para-quem" data-foto="5">
-      <div class="miolo">
-        <h2 class="entra">Para quem é este e-book</h2>
-        <div class="listas entra">
-          <div class="sim">
-            <h3>É para</h3>
-            <ul>
-              <li><b>RH ou Departamento Pessoal</b> que recebe as denúncias e conduz o caso sem área de compliance.</li>
-              <li><b>Compliance de uma ou duas pessoas</b> que quer a mesma sequência em todos os casos.</li>
-              <li><b>Sócio, diretor ou jurídico</b> que recebeu um caso e precisa definir quem cuida de quê.</li>
-            </ul>
-          </div>
-          <div class="nao">
-            <h3>Não é para</h3>
-            <ul>
-              <li>Quem quer fazer uma denúncia.</li>
-              <li>Quem procura como implantar ou divulgar um canal.</li>
-              <li>Quem precisa de orientação jurídica sobre um caso específico.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="dobra" id="recebe" data-foto="0">
-      <div class="miolo meio">
-        <div class="palco3d entra" aria-hidden="true"><div class="moldura"><div><img src="assets/cenas/guia-retrato.webp" alt="" loading="lazy"></div></div><div class="guia3d"><div class="livro"><div class="capa real"><img src="assets/cenas/capa-ebook.webp" alt="" loading="lazy"></div></div></div></div>
-        <div class="recebe entra">
-          <h2>O que você recebe por R$ 7,90</h2>
-          <ul>
-            <li>O e-book “Guia visual do canal de denúncias”: 37 páginas diagramadas sobre o tratamento de uma denúncia, do recebimento à conclusão.</li>
-            <li>7 passos na ordem do tratamento, dos primeiros cuidados à documentação e conclusão.</li>
-            <li>No passo 7, um checklist de sim ou não, em 6 blocos, para avaliar se a empresa está preparada. É autoavaliação: não é certificação nem comprovação de conformidade.</li>
+  <header class="hero escura" id="topo">
+    <svg class="curvas curvas-topo" viewBox="0 0 820 820" fill="none" aria-hidden="true"><circle cx="410" cy="410" r="380" stroke="#C8102E" stroke-width="34" opacity=".85"/><circle cx="410" cy="410" r="330" stroke="#F2F3F7" stroke-width="28" opacity=".16"/></svg>
+    <div class="miolo" style="position:relative">
+      <img class="logo" src="assets/logo-branca.webp" width="600" height="152" alt="Legal Ética by LegalControl">
+      <div class="duas">
+        <div>
+          <p class="rotulo">E-book | Compliance e integridade corporativa</p>
+          <h1>Sua empresa tem um canal de denúncias. <em>Mas está preparada para tratar uma denúncia?</em></h1>
+          <p class="lead">Conheça os 7 passos para estruturar a gestão de denúncias da sua empresa, reduzir riscos e fortalecer seus mecanismos de integridade.</p>
+          <ul class="nums">
+            <li><b>37</b>páginas</li>
+            <li><b>7</b>passos práticos</li>
+            <li><b>34</b>perguntas de autoavaliação</li>
           </ul>
-          <p class="preco"><span class="de">De <s>R$ 27,90</s> por</span> R$ 7,90</p>
-          <p>Pagamento pela Hotmart.</p>
-          <a class="botao" href="#compra">Comprar o guia por R$ 7,90</a>
+          <div class="compra">
+            <a class="botao" href="#compra" data-cta="topo">Quero meu guia</a>
+            <p class="preco">De <s>R$ 27,90</s> por <strong>R$ 7,90</strong></p>
+          </div>
+          <p class="nota">Compra segura pela Hotmart · Acesso digital</p>
         </div>
+        <div class="livro3d"><div class="livro"><img src="assets/capa-guia-visual.webp" srcset="assets/capa-guia-visual-480.webp 480w, assets/capa-guia-visual.webp 900w" sizes="(min-width: 900px) 346px, 60vw" width="900" height="1273" fetchpriority="high" alt="Capa do e-book Guia visual do canal de denúncias: 7 passos para organizar o tratamento de denúncias dentro da sua empresa"></div></div>
       </div>
-    </section>
+    </div>
+  </header>
 
-    <section class="dobra papel frase" id="proxima" data-foto="6">
+  <main>
+    <section class="suave" id="desafio">
       <div class="miolo">
-        <blockquote class="entra">“Pequenas falhas no início podem gerar grandes problemas durante a apuração.”</blockquote>
-        <div class="entra"><a class="botao" href="#compra">Comprar o guia por R$ 7,90</a></div>
+        <div class="duas2">
+          <div class="cab cola">
+            <h2>Receber uma denúncia é <em>apenas o começo.</em></h2>
+            <p class="lead">Quando uma manifestação chega, sua empresa precisa estar preparada para tomar decisões que envolvem pessoas, informações confidenciais e riscos organizacionais.</p>
+          </div>
+          <ul class="dores">
+            <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="11" r="5"/><path d="M4 27c0-5 4-9 9-9 2 0 4 .6 5.500 1.700M20 24l3 3 6-7"/></svg>Quem deve receber e analisar a denúncia?</li>
+            <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 29 27H3zM16 13v6M16 23v.1"/></svg>Como identificar situações que exigem atenção imediata?</li>
+            <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 27 8v8c0 6-4.500 10-11 12C9.500 26 5 22 5 16V8zM11 16l4 4 6-8"/></svg>Como evitar conflitos de interesse e proteger os envolvidos?</li>
+            <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 4h12l6 6v18H7zM19 4v6h6M11 16h10M11 21h10"/></svg>Quais informações precisam ser registradas?</li>
+            <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="9"/><path d="m21 21 7 7"/></svg>Como conduzir uma investigação interna?</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="dobra" id="compra" data-foto="7">
-      <div class="miolo meio" style="align-items:start">
-        <div class="entra">
-          <h2>Compre o guia em 3 passos</h2>
-          <p class="preco"><span class="de">De <s>R$ 27,90</s> por</span> R$ 7,90</p>
-          <p>Pagamento pela Hotmart.</p>
-          <ol class="passos">
-            <li>Preencha os 5 campos.</li>
-            <li>Pague R$ 7,90 na Hotmart.</li>
-            <li><span>Receba o acesso ao guia pela Hotmart.</span></li>
-          </ol>
-          <div class="vitrine"><div class="guia3d solto" aria-hidden="true"><i class="folha f2"></i><i class="folha f1"></i><div class="livro"><div class="capa real"><img src="assets/cenas/capa-ebook.webp" alt="" loading="lazy"></div></div></div><ul class="specs"><li>7 passos em ordem</li><li>37 páginas</li><li>Checklist em 6 blocos</li></ul></div>
+    <section class="escura alerta" id="prevencao">
+      <div class="miolo">
+        <p>A ausência de procedimentos claros <em>pode comprometer</em> a confidencialidade, a qualidade das investigações e a credibilidade do programa de integridade.</p>
+        <p>Estruturar esses processos <em>antes que uma denúncia aconteça</em> é uma importante medida de prevenção e gestão de riscos.</p>
+      </div>
+    </section>
+
+    <section id="passos">
+      <div class="miolo duas2">
+        <div class="cola">
+          <div class="texto2">
+            <h2>Da primeira manifestação à conclusão: <em>saiba como conduzir cada etapa.</em></h2>
+            <p class="lead">O Guia Visual do Canal de Denúncias foi desenvolvido pela Legal Ética para auxiliar empresas na estruturação e no aprimoramento dos seus processos de gestão de denúncias.</p>
+            <p>São 37 páginas ilustradas que combinam conhecimento técnico, orientações práticas, exemplos e ferramentas de apoio à tomada de decisão.</p>
+            <p>Um material prático para consultar e aplicar na rotina dos profissionais responsáveis pela integridade da sua organização.</p>
+          </div>
+          <a class="botao" style="margin-top:32px" href="#compra" data-cta="passos">Quero meu guia</a>
         </div>
-        <form class="ficha entra" novalidate>
-          <div class="campo"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required aria-describedby="e-nome"><small class="erro" id="e-nome" data-msg="Informe seu nome."></small></div>
-          <div class="campo"><label for="f-email">E-mail corporativo</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="a-email e-email"><small id="a-email">Se não tiver, use o e-mail que você mais acompanha.</small><small class="erro" id="e-email" data-msg="Confira o e-mail. Exemplo: nome@empresa.com.br"></small></div>
-          <div class="campo"><label for="f-tel">WhatsApp</label><input id="f-tel" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required pattern="(\D*\d){10,13}\D*" aria-describedby="a-tel e-tel"><small id="a-tel">Com DDD.</small><small class="erro" id="e-tel" data-msg="Informe o número com DDD."></small></div>
-          <div class="campo"><label for="f-porte">Número de funcionários</label><select id="f-porte" name="funcionarios" required aria-describedby="a-porte e-porte"><option value="">Escolha</option><option>Até 50</option><option>51 a 200</option><option>201 a 1.000</option><option>Mais de 1.000</option></select><small id="a-porte">Uma estimativa serve.</small><small class="erro" id="e-porte" data-msg="Escolha uma faixa."></small></div>
-          <div class="campo"><label for="f-canal">A empresa já tem canal de denúncias?</label><select id="f-canal" name="canal" required aria-describedby="a-canal e-canal"><option value="">Escolha</option><option>Não</option><option>Sim, interno</option><option>Sim, com fornecedor</option></select><small id="a-canal">Interno é o que a própria empresa opera, como e-mail ou formulário.</small><small class="erro" id="e-canal" data-msg="Escolha uma opção."></small></div>
-          <small>A Legal Ética vende canal de denúncias. Seus dados ficam registrados ao enviar este formulário, mesmo que você não conclua o pagamento. O contato comercial depende da opção abaixo.</small>
-          <label class="aceite"><input type="checkbox" name="aceite"><span>Aceito que a Legal Ética fale comigo, por WhatsApp ou e-mail, sobre canal de denúncias.</span></label>
-          <small>Opcional. Você compra o guia marcando ou não.</small>
-          <button class="botao" type="submit">Comprar o guia por R$ 7,90</button>
-          <small style="display:block;text-align:center;margin-top:8px">Você segue para o pagamento na Hotmart.</small>
+        <div>
+          <h3 class="sub">Conheça os 7 passos</h3>
+          <ol class="passos">
+            <li><h3>Primeiros cuidados ao receber uma denúncia</h3><p>Estabeleça procedimentos para acolher manifestações, preservar informações e proteger a identidade do denunciante.</p></li>
+            <li><h3>Registro e análise inicial</h3><p>Organize as informações recebidas e estabeleça critérios para classificação e encaminhamento das manifestações.</p></li>
+            <li><h3>Avaliação de gravidade e riscos</h3><p>Identifique situações críticas e estabeleça prioridades de tratamento.</p></li>
+            <li><h3>Definição dos responsáveis</h3><p>Distribua responsabilidades, estabeleça níveis de acesso e previna conflitos de interesse.</p></li>
+            <li><h3>Organização da apuração</h3><p>Planeje investigações internas, preserve evidências e conduza entrevistas com imparcialidade.</p></li>
+            <li><h3>Documentação e conclusão</h3><p>Registre as providências adotadas, fundamente decisões e formalize o encerramento dos casos.</p></li>
+            <li><h3>Avaliação da estrutura interna</h3><p>Identifique pontos fortes, fragilidades e oportunidades de melhoria nos procedimentos da sua empresa.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="escura" id="ferramentas">
+      <div class="miolo">
+        <div class="cab"><h2>Mais do que conteúdo. <em>Ferramentas para aplicar na sua empresa.</em></h2></div>
+        <ul class="grandes">
+          <li><b>34</b><h3>perguntas de autoavaliação</h3><p>Identifique pontos fortes e oportunidades de melhoria nos processos internos.</p></li>
+          <li><b>13</b><h3>categorias de denúncias</h3><p>Conheça critérios de classificação e exemplos de manifestações.</p></li>
+          <li><b>4</b><h3>níveis de criticidade</h3><p>Organize prioridades conforme a gravidade, os riscos e a urgência de cada situação.</p></li>
+          <li><b>9</b><h3>etapas do relatório de investigação</h3><p>Conheça uma estrutura para documentar apurações internas e fundamentar conclusões.</p></li>
+          <li><b>11</b><h3>verificações de encerramento</h3><p>Avalie os cuidados necessários antes de concluir o tratamento de uma denúncia.</p></li>
+          <li><b>7</b><h3>passos para gestão de denúncias</h3><p>Estruture o fluxo de tratamento das manifestações, do recebimento à conclusão.</p></li>
+        </ul>
+        <p class="mais">O guia também reúne <strong>indicadores de acompanhamento</strong>, orientações sobre <strong>LGPD e confidencialidade</strong> e boas práticas de <strong>prevenção de retaliações</strong>.</p>
+      </div>
+    </section>
+
+    <section class="suave" id="base-legal">
+      <div class="miolo">
+        <div class="cab">
+          <h2>Conhecimento técnico conectado à <em>realidade das empresas.</em></h2>
+          <p class="lead">O conteúdo foi desenvolvido com base na legislação brasileira e nas boas práticas de compliance e gestão de denúncias, contemplando temas relacionados à:</p>
+        </div>
+        <ul class="leis">
+          <li><b>Lei nº 14.457/2022</b>Prevenção e combate ao assédio e à violência no trabalho</li>
+          <li><b>NR-1</b>Gerenciamento de riscos ocupacionais</li>
+          <li><b>Lei nº 12.846/2013</b>Lei Anticorrupção</li>
+          <li><b>LGPD</b>Lei Geral de Proteção de Dados</li>
+          <li><b>ISO 37002</b>Gestão de denúncias</li>
+          <li><b>ISO 37001</b>Gestão antissuborno</li>
+          <li><b>ISO 37301</b>Gestão de compliance</li>
+        </ul>
+        <p class="arremate">Orientações técnicas apresentadas de maneira visual, objetiva e aplicável à rotina corporativa.</p>
+      </div>
+    </section>
+
+    <section id="para-quem">
+      <div class="miolo duas2">
+        <div class="cola texto2">
+          <h2>Para quem este guia foi desenvolvido?</h2>
+          <p class="lead">Para profissionais e organizações que desejam aprimorar seus mecanismos de integridade, prevenir riscos e estruturar processos mais confiáveis de gestão de denúncias.</p>
+        </div>
+        <div>
+          <ul class="publico">
+            <li>Profissionais de Recursos Humanos e Departamento Pessoal</li>
+            <li>Profissionais de Compliance e Integridade</li>
+            <li>Departamentos Jurídicos</li>
+            <li>Profissionais de Auditoria e Gestão de Riscos</li>
+            <li>Profissionais de Governança Corporativa</li>
+            <li>Membros da CIPA</li>
+            <li>Gestores, diretores e empresários</li>
+          </ul>
+          <p style="margin-top:32px">Seja para estruturar novos procedimentos ou aprimorar um canal de denúncias já existente, este guia oferece uma referência prática para orientar os próximos passos da sua empresa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="escura conceito" id="conceito">
+      <div class="miolo"><p>Ter um canal de denúncias é importante. <em>Estar preparado para gerenciar cada denúncia é o que faz a diferença.</em></p></div>
+    </section>
+
+    <section class="marca" id="legal-etica">
+      <div class="miolo duas2">
+        <img class="logo" src="assets/logo-legal-etica.webp" width="600" height="152" loading="lazy" alt="Legal Ética by LegalControl">
+        <div class="texto2">
+          <h2>Quem está por trás deste material?</h2>
+          <p>A Legal Ética, solução da Legal Control, é uma plataforma especializada em gestão de canais de denúncias que auxilia empresas na organização dos seus processos, na proteção das informações e no fortalecimento dos seus mecanismos de integridade.</p>
+          <p>Acreditamos que ambientes corporativos mais éticos e seguros são construídos com tecnologia, conhecimento e processos bem estruturados.</p>
+          <p>Este guia nasceu com o propósito de compartilhar conhecimento e aproximar as boas práticas de compliance da realidade das organizações.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="escura oferta" id="oferta">
+      <svg class="curvas" style="right:-380px;bottom:-420px;width:760px" viewBox="0 0 820 820" fill="none" aria-hidden="true"><circle cx="410" cy="410" r="380" stroke="#C8102E" stroke-width="30" opacity=".5"/><circle cx="410" cy="410" r="330" stroke="#F2F3F7" stroke-width="26" opacity=".1"/></svg>
+      <div class="miolo duas2" style="position:relative">
+        <div>
+          <div class="texto2">
+            <h2>Prepare sua empresa <em>antes que a próxima denúncia chegue.</em></h2>
+            <p class="lead">Adquira o Guia Visual do Canal de Denúncias e dê o próximo passo na estruturação dos mecanismos de integridade da sua organização.</p>
+          </div>
+          <h3 style="margin-bottom:8px">Ao adquirir o guia, você terá acesso a:</h3>
+          <ul class="leva">
+            <li>E-book completo com 37 páginas ilustradas</li>
+            <li>Checklist de autoavaliação com 34 perguntas</li>
+            <li>Modelo de classificação de criticidade</li>
+            <li>Estrutura de relatório de investigação</li>
+            <li>Checklists operacionais</li>
+            <li>Orientações práticas sobre compliance, LGPD e gestão de denúncias</li>
+            <li>Acesso digital após a confirmação do pagamento</li>
+          </ul>
+        </div>
+        <div class="cartao">
+          <img src="assets/capa-guia-visual-480.webp" width="480" height="679" loading="lazy" alt="">
+          <div>
+            <p class="rotulo">Oferta especial de lançamento</p>
+            <p class="de">De <s>R$ 27,90</s> por</p>
+            <p class="valor">R$ 7,90</p>
+            <p>Pagamento único.</p>
+          </div>
+          <div style="grid-column:1/-1">
+            <a class="botao" style="margin-top:0" href="#compra" data-cta="oferta">Quero adquirir meu guia</a>
+            <small style="text-align:center">Pagamento seguro pela Hotmart.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="suave" id="compra">
+      <div class="miolo duas2">
+        <div class="cola">
+          <div class="texto2">
+            <h2>Garanta seu exemplar</h2>
+            <p class="lead">Preencha seus dados para continuar com a compra do Guia Visual do Canal de Denúncias.</p>
+          </div>
+          <div class="resumo"><img src="assets/capa-guia-visual-480.webp" width="480" height="679" loading="lazy" alt=""><p><b>Guia Visual do Canal de Denúncias</b>E-book com 37 páginas ilustradas<br>R$ 7,90 · Pagamento único</p></div>
+        </div>
+        <form class="ficha" method="post" novalidate>
+          <div class="campo"><label for="f-nome">Nome completo</label><input id="f-nome" name="nome" autocomplete="name" placeholder="Seu nome" required aria-describedby="e-nome"><span class="erro" id="e-nome" data-msg="Informe seu nome."></span></div>
+          <div class="campo"><label for="f-email">E-mail profissional</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="seuemail@empresa.com.br" required aria-describedby="e-email"><span class="erro" id="e-email" data-msg="Confira o e-mail. Exemplo: seuemail@empresa.com.br"></span></div>
+          <div class="campo"><label for="f-tel">WhatsApp</label><input id="f-tel" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999" required pattern="(\D*\d){10,13}\D*" aria-describedby="e-tel"><span class="erro" id="e-tel" data-msg="Informe o número com DDD."></span></div>
+          <div class="campo"><label for="f-porte">Quantos colaboradores sua empresa possui?</label><select id="f-porte" name="funcionarios" required aria-describedby="e-porte"><option value="">Selecione</option><option>Até 49 colaboradores</option><option>De 50 a 99 colaboradores</option><option>De 100 a 249 colaboradores</option><option>De 250 a 499 colaboradores</option><option>De 500 a 999 colaboradores</option><option>1.000 ou mais colaboradores</option></select><span class="erro" id="e-porte" data-msg="Selecione uma faixa."></span></div>
+          <div class="campo"><label for="f-canal">Sua empresa possui um canal de denúncias?</label><select id="f-canal" name="canal" required aria-describedby="e-canal"><option value="">Selecione</option><option>Sim, utilizamos uma plataforma especializada</option><option>Sim, utilizamos um canal interno</option><option>Ainda não possuímos</option><option>Estamos em fase de implementação</option><option>Não sei informar</option></select><span class="erro" id="e-canal" data-msg="Selecione uma opção."></span></div>
+          <label class="aceite"><input type="checkbox" name="aceite"><span>Desejo receber conteúdos e comunicações comerciais da Legal Ética por e-mail e WhatsApp. <i>(Opcional)</i></span></label>
+          <p class="dados">Ao continuar, seus dados são registrados pela Legal Ética antes do pagamento, mesmo que a compra não seja concluída. Eles são usados para registrar seu interesse no guia, dar continuidade ao pedido e conhecer o perfil da sua empresa, inclusive para análise comercial. O envio de comunicações comerciais depende da opção acima. <a data-politica href="#" target="_blank" rel="noopener" hidden>Política de Privacidade</a></p>
+          <button class="botao" type="submit">Continuar para o pagamento · R$ 7,90</button>
           <p role="status"></p>
+          <noscript><p class="erro">Para enviar o formulário, ative o JavaScript no navegador.</p></noscript>
         </form>
       </div>
     </section>
 
-    <section class="dobra papel" id="perguntas" data-foto="3">
-      <div class="miolo dois">
-        <h2 class="entra">Perguntas frequentes</h2>
-        <div class="faq entra">
-          <details><summary>Já temos canal de denúncias. O guia serve?</summary><p>O guia trata do que vem depois que a denúncia chega.</p></details>
-          <details><summary>37 páginas não é pouco?</summary><p>São 37 páginas para 7 passos, e o último é um checklist. Cada passo trata de um momento do caso, dos primeiros cuidados à documentação e conclusão.</p></details>
-          <details><summary>É propaganda da Legal Ética?</summary><p>A Legal Ética vende canal de denúncias e avisa isso nesta página. O conteúdo do guia são os 7 passos listados acima. A marca aparece em todas as páginas do guia, e a apresentação comercial da Legal Ética fica só na última.</p></details>
-          <details><summary>Por que preencher um formulário antes de pagar?</summary><p>Porque a Legal Ética quer saber quem compra o guia e, se você aceitar, apresentar o canal de denúncias. O aceite é opcional e não muda a compra.</p></details>
-          <details><summary>Como recebo o guia? Tem nota fiscal?</summary><p>A Hotmart libera o acesso depois que o pagamento é confirmado.</p></details>
-          <details><summary>E se o guia não servir para mim?</summary><p>Você pode pedir reembolso pela Hotmart dentro do prazo de garantia informado no pagamento.</p></details>
-          <details><summary>O guia garante que a empresa cumpre a lei?</summary><p>Não. Ele organiza as etapas do tratamento de uma denúncia. Não substitui orientação jurídica nem analisa o caso da sua empresa.</p></details>
+    <section id="perguntas">
+      <div class="miolo duas2">
+        <h2 class="cola">Perguntas frequentes</h2>
+        <div class="faq">
+          <details><summary><h3>Minha empresa já possui um canal de denúncias. O guia é indicado?</h3></summary><p>Sim. O material foi desenvolvido tanto para empresas que estão estruturando seus processos quanto para organizações que desejam aprimorar seus procedimentos de tratamento de denúncias.</p></details>
+          <details><summary><h3>Preciso ter conhecimento prévio em compliance?</h3></summary><p>Não. O conteúdo apresenta orientações de maneira visual e objetiva, permitindo sua utilização por profissionais de diferentes áreas.</p></details>
+          <details><summary><h3>O guia inclui modelos e checklists?</h3></summary><p>Sim. O material inclui ferramentas de autoavaliação, classificação de criticidade, estrutura de relatório de investigação e checklist de encerramento.</p></details>
+          <details><summary><h3>O conteúdo aborda legislação e normas?</h3></summary><p>Sim. O guia aborda referências legais e normativas relacionadas à gestão de denúncias, à proteção de dados, à prevenção ao assédio e ao compliance.</p></details>
+          <details><summary><h3>Como receberei o e-book?</h3></summary><p>Após a confirmação do pagamento, o acesso ao material digital será disponibilizado pela Hotmart.</p></details>
+          <details><summary><h3>O pagamento é seguro?</h3></summary><p>Sim. O pagamento é processado pela Hotmart.</p></details>
+          <details><summary><h3>Posso solicitar reembolso?</h3></summary><p>Você poderá solicitar o reembolso pela Hotmart dentro do prazo de garantia informado no momento da compra.</p></details>
+          <details><summary><h3>O guia substitui uma consultoria jurídica?</h3></summary><p>Não. O material possui caráter educativo e orientativo e não substitui uma avaliação jurídica ou técnica especializada.</p></details>
         </div>
       </div>
     </section>
-    </div>
   </main>
-  <footer class="rodape">
-    <div>
-      <img src="assets/logo-branca.webp" width="600" height="152" alt="Legal Ética by LegalControl" loading="lazy">
+
+  <footer>
+    <div class="miolo">
+      <img src="assets/logo-branca.webp" width="600" height="152" loading="lazy" alt="Legal Ética by LegalControl">
       <nav aria-label="Canais da Legal Ética">
         <a href="https://legaletica.com/" target="_blank" rel="noopener">Site oficial</a>
         <a href="https://www.instagram.com/legaletica_/" target="_blank" rel="noopener">Instagram @legaletica_</a>
+        <a data-politica href="#" target="_blank" rel="noopener" hidden>Política de Privacidade</a>
       </nav>
     </div>
   </footer>
-  <div class="topo"><span><s>R$ 27,90</s>R$ 7,90</span><a class="botao" href="#compra">Comprar o guia</a></div>
-  <div class="barra"><p>7 passos, o último é um checklist</p><a class="botao" href="#compra">Comprar o guia por R$ 7,90</a></div>
-  <button class="proximo" type="button" aria-label="Ir para o próximo passo"><span>Ver os 7 passos</span></button>
+
+  <div class="fixo"><div class="miolo"><img src="assets/logo-legal-etica.webp" width="600" height="152" alt=""><a class="botao" href="#compra" data-cta="fixo">Quero meu guia</a></div></div>
 
   <script>
-    // shortcut: cenas geradas por script; trocar por HTML fixo quando a copy e as fotos forem aprovadas.
-    // Foto de cada cena: [arquivo, foco x no desktop, foco x no celular, variáveis extras].
-    // Hero: a sala inteira. Cena 1: a mesma foto fechada no monitor e na luminária (no celular, luminária e janela). Cena 2: fechada na mão preenchendo a ficha.
-    // Zoom sempre >= 1 e ponto de fuga y <= 96%: a marca do plano gratuito continua fora do quadro.
-    const fotos = [
-      ['cena-0', 65, 60],
-      ['cena-0', 100, 82, '--de:1.06;--para:1.3;--dur:1.8s;--ox:100%;--oy:45%;--dem:1.15;--pm:1.2;--oym:-138%'],
-      ['cena-2', 100, 90, '--de:1.4;--para:1.5;--dur:2.5s;--ox:65%;--oy:95%;--dem:1.38;--pm:1.45;--oym:96%'],
-      ['cena-3', 60, 62], ['cena-4', 70, 70], ['cena-5', 62, 60], ['cena-6', 72, 74], ['cena-7', 65, 60],
-    ];
-    // [título, gancho, 3 itens do passo]. Quantidades e páginas conferidas com o PDF de 37 páginas em 28/12/2026.
-    const partes = [
-      ['Primeiros cuidados ao receber', 'Compartilhar a denúncia em grupo de mensagens é uma das 6 práticas a evitar. O guia explica por quê.', ['6 cuidados na hora de receber o relato', 'Denúncia anônima e confidencial: a diferença', 'Tabela: o que evitar e por que é um problema']],
-      ['Registro e análise inicial', 'Relato guardado em e-mail pessoal ou conversa informal aumenta o risco de perder informação.', ['Os 10 campos que devem constar no registro', '7 perguntas para a análise preliminar', '13 categorias de exemplo para classificar o relato']],
-      ['Avaliação de gravidade e riscos', 'Alguns casos não podem esperar o fim da apuração. O guia mostra como reconhecer quais.', ['7 fatores para avaliar a gravidade do caso', 'Tabela de criticidade em 4 níveis, do baixo ao crítico', 'Situações que pedem medidas imediatas e como agir']],
-      ['Definição dos responsáveis', 'E quando a denúncia envolve o gestor de quem deveria apurar? O guia trata desse cenário.', ['Áreas que podem participar e o papel de cada uma', '5 medidas para tratar conflitos de interesse', 'Níveis de acesso: quem consulta, edita e decide']],
-      ['Organização da apuração', 'Uma entrevista mal conduzida pode induzir respostas. O guia separa o antes, o durante e o depois.', ['Plano de apuração: 10 pontos a definir antes', 'Como preservar evidências, inclusive as digitais', '10 indicadores para acompanhar o andamento']],
-      ['Documentação e conclusão', 'O que não é registrado pode ficar difícil de comprovar. O guia lista o que documentar em cada etapa.', ['11 registros que devem ficar documentados', 'Relatório de apuração: estrutura em 9 partes', 'Medidas, encaminhamentos e conferência de encerramento']],
-      ['Checklist da empresa', 'Ter um canal é só o começo. Sua empresa está preparada para tratar o que chega por ele?', ['Checklist de sim ou não em 6 blocos', 'Do recebimento e registro à segurança e acompanhamento', 'Autoavaliação: não é certificação nem comprovação de conformidade']],
-    ];
-    const detalhe = (itens) => `<ul class="itens">${itens.map(t => `<li>${t}</li>`).join('')}</ul>`;
-
-    const $ = s => document.querySelector(s);
-    const main = $('.venda'), palco = $('.palco');
-    palco.innerHTML = fotos.map(([f, x, xm, extra = ''], i) => `<img src="assets/cenas/${f}.webp" alt="" decoding="async" style="--x:${x}%;--xm:${xm}%;${extra}"${i ? '' : ' class="on"'}>`).join('');
-    partes.forEach(([titulo, frase, itens], i) => {
-      main.insertAdjacentHTML('beforebegin', `<section class="cena" id="c${i + 1}">
-        <div class="texto"><span class="n" aria-hidden="true">0${i + 1}</span><h2>${titulo}</h2><p>${frase}</p>${detalhe(itens)}</div></section>`);
-    });
-
-    // Celular: lista compacta dos 7 passos no lugar das 7 telas cheias.
-    if (matchMedia('(max-width: 899px)').matches) {
-      document.documentElement.classList.add('compacto');
-      main.insertAdjacentHTML('beforebegin', `<section class="dobra passos-m" id="passos" data-foto="0">
-        <div class="miolo"><div class="entra">
-          <p class="rotulo">O que tem no guia</p>
-          <h2>7 passos, do recebimento à conclusão</h2>
-          <p class="lead">Toque em um passo para ver o que ele traz.</p>
-          <div class="lista">${partes.map(([titulo, frase, itens], i) => `<details><summary><span class="num">0${i + 1}</span><span>${titulo}</span></summary>
-            <div class="corpo"><p>${frase}</p><ul>${itens.map(t => `<li>${t}</li>`).join('')}</ul></div></details>`).join('')}</div>
-          <a class="botao" href="#compra">Comprar o guia por R$ 7,90</a>
-        </div></div></section>`);
-    }
-
-    // Títulos e citação entram palavra por palavra.
-    document.querySelectorAll('.cena h1, .cena h2, .dobra h2, .dobra blockquote').forEach(el => [...el.childNodes].filter(n => n.nodeType === 3 && n.data.trim()).forEach(n => {
-      const f = document.createDocumentFragment();
-      n.data.trim().split(/\s+/).forEach((w, k) => { const p = document.createElement('span'); p.className = 'pal'; p.style.setProperty('--k', k); p.textContent = w; f.append(p, ' '); });
-      n.replaceWith(f);
-    }));
-    const cenas = [...document.querySelectorAll('.cena')], imgs = [...palco.children];
-    const proximo = $('.proximo');
-    // Rolagem nativa. O botão "Próximo passo" leva à seção seguinte.
-    proximo.addEventListener('click', () => (secoes[secoes.indexOf(atual) + 1] || $('.venda')).scrollIntoView());
-    function ativar(i) {
-      proximo.firstChild.textContent = i ? (i < 7 ? 'Próximo passo' : 'Continuar') : 'Ver os 7 passos';
-      imgs.forEach((im, k) => im.classList.toggle('on', k === i));
-    }
-    // A seção ativa é a que cruza o meio da tela. Medido na rolagem, e não com IntersectionObserver e rootMargin,
-    // porque a margem é ignorada quando a página roda dentro de uma moldura de outro domínio (o link publicado).
-    const secoes = [...cenas, ...document.querySelectorAll('.dobra')];
-    let atual = null;
-    function medir() {
-      const meio = innerHeight / 2;
-      document.documentElement.style.setProperty('--prog', scrollY / (document.documentElement.scrollHeight - innerHeight));
-      for (const sec of secoes) {
-        const r = sec.getBoundingClientRect();
-        if (r.top < innerHeight * .8 && r.bottom > 0) sec.classList.add('vista');
-        if (r.top > meio || r.bottom <= meio || sec === atual) continue;
-        atual = sec;
-        const i = cenas.indexOf(sec);
-        document.body.classList.toggle('pos', i < 0);
-        document.body.classList.toggle('fora-hero', i !== 0);
-        document.body.classList.toggle('na-compra', !!sec.querySelector('.botao'));   // seção com botão próprio: o CTA fixo sai, para não repetir
-        if (i >= 0) ativar(i);
-        else imgs.forEach((im, k) => im.classList.toggle('on', k == sec.dataset.foto));   // dobras: a foto de fundo continua trocando
-      }
-    }
-    addEventListener('scroll', medir, { passive: true });
-    addEventListener('resize', medir);
-
-    // Formulário: valida campo a campo e envia ao RD Station Marketing (conversão via chave de API).
-    // HOTMART: cole o link do checkout para que, depois do envio, a pessoa siga para o pagamento.
-    const ENVIO = {
+    /* ---------- Configuração ---------- */
+    const CONFIG = {
+      // RD Station Marketing (conversão via chave de API)
       rdApiKey: 'tvkBWFGQXRCrFDxjzLGcJZUSMznysUPRReLs',
       conversao: 'LE - E-book Canal de Denúncias - Compra',
-      hotmart: 'https://pay.hotmart.com/J109026185M'
+      // Checkout
+      hotmart: 'https://pay.hotmart.com/J109026185M',
+      // Endereço da política. Vazio = o link não aparece.
+      politica: '',
+      // Contêiner do Google Tag Manager. Ex.: 'GTM-XXXXXXX'. Vazio = nada é carregado.
+      gtm: ''
     };
+
+    const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+    if (CONFIG.politica) $$('[data-politica]').forEach(a => { a.href = CONFIG.politica; a.hidden = false; });
+
+    /* ---------- Eventos ----------
+       Cada etapa vira um evento no dataLayer, sem nome, e-mail ou telefone.
+       O redirecionamento NÃO é compra: a venda confirmada vem da Hotmart. */
+    window.dataLayer = window.dataLayer || [];
+    const evento = (event, dados = {}) => window.dataLayer.push({ event, ...dados });
+    if (CONFIG.gtm) {
+      window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+      const s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(CONFIG.gtm);
+      document.head.append(s);
+    }
+    evento('lp_visualizacao');
+    $$('[data-cta]').forEach(a => a.addEventListener('click', () => evento('cta_clique', { cta_local: a.dataset.cta, cta_texto: a.textContent.trim() })));
+
+    /* ---------- Origem da campanha: guarda as UTMs durante a visita ---------- */
+    const UTMS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+    const url = new URLSearchParams(location.search);
+    let origem = {};
+    UTMS.concat('src', 'sck').forEach(k => { const v = url.get(k); if (v) origem[k] = v.slice(0, 200); });
+    try {
+      if (Object.keys(origem).length) sessionStorage.setItem('le_origem', JSON.stringify(origem));
+      else origem = JSON.parse(sessionStorage.getItem('le_origem')) || {};
+    } catch (e) { /* sem armazenamento: vale a URL atual */ }
+
+    function linkHotmart() {
+      const u = new URL(CONFIG.hotmart);
+      Object.entries(origem).forEach(([k, v]) => u.searchParams.set(k, v));
+      if (!origem.sck) u.searchParams.set('sck', ['utm_source', 'utm_medium', 'utm_campaign'].map(k => origem[k]).filter(Boolean).join('_').slice(0, 100) || 'lp_guia_visual');
+      return u.href;
+    }
+
+    /* ---------- Formulário: valida, registra o lead no RD Station e segue para a Hotmart ---------- */
     const ficha = $('.ficha'), estado = ficha.querySelector('[role=status]'), enviar = ficha.querySelector('button[type=submit]');
-    const qs = new URLSearchParams(location.search);
-    let enviado = false;
-    const conferir = c => { const ok = c.checkValidity(), m = $('#e-' + c.id.slice(2)); c.setAttribute('aria-invalid', !ok); m.textContent = ok ? '' : m.dataset.msg; return ok; };
+    let enviando = false, ultimoEnvio = '', comecou = false;
+    const conferir = c => { c.value = c.type === 'checkbox' ? c.value : c.value.trim(); const ok = c.checkValidity(), m = $('#e-' + c.id.slice(2)); c.setAttribute('aria-invalid', !ok); m.textContent = ok ? '' : m.dataset.msg; return ok; };
+    ficha.addEventListener('input', () => { if (!comecou) { comecou = true; evento('formulario_inicio'); } });
     ficha.addEventListener('focusout', e => e.target.required && e.target.hasAttribute('aria-invalid') && conferir(e.target));
-    const seguir = () => { if (ENVIO.hotmart) location.href = ENVIO.hotmart; };
-    ficha.addEventListener('submit', async e => {
-      e.preventDefault();
-      const ruins = [...ficha.querySelectorAll('[required]')].filter(c => !conferir(c));
-      if (ruins.length) { estado.textContent = 'Não foi possível enviar. Confira os campos destacados e tente de novo.'; ruins[0].focus(); return; }
-      if (enviado) { estado.textContent = ENVIO.hotmart ? 'Dados recebidos. Abrindo o pagamento na Hotmart.' : 'Dados recebidos.'; seguir(); return; }
-      const f = Object.fromEntries([...new FormData(ficha)].map(([k, v]) => [k, String(v).trim()]));
-      const payload = { conversion_identifier: ENVIO.conversao, email: f.email, name: f.nome, mobile_phone: f.whatsapp,
-        cf_numero_de_funcionarios: f.funcionarios, cf_empresa_tem_canal_de_denuncias: f.canal };
-      [['utm_source', 'traffic_source'], ['utm_medium', 'traffic_medium'], ['utm_campaign', 'traffic_campaign']].forEach(([u, k]) => { const v = qs.get(u); if (v) payload[k] = v.slice(0, 200); });
-      if (f.aceite) payload.legal_bases = [{ category: 'communications', type: 'consent', status: 'granted' }];
-      enviar.disabled = true; estado.textContent = 'Enviando…';
+
+    const etiqueta = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    async function registrar(payload) {
       const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), 15000);
       try {
-        const r = await fetch('https://api.rd.services/platform/conversions?api_key=' + encodeURIComponent(ENVIO.rdApiKey), {
+        return await fetch('https://api.rd.services/platform/conversions?api_key=' + encodeURIComponent(CONFIG.rdApiKey), {
           method: 'POST', headers: { 'Content-Type': 'application/json', accept: 'application/json' },
           body: JSON.stringify({ event_type: 'CONVERSION', event_family: 'CDP', payload }), signal: ctrl.signal });
+      } finally { clearTimeout(timer); }
+    }
+    function seguir() {
+      estado.textContent = 'Dados recebidos. Abrindo o pagamento na Hotmart.';
+      evento('hotmart_redirecionamento');
+      setTimeout(() => { location.href = linkHotmart(); }, 300);   // tempo para as tags dispararem
+    }
+
+    ficha.addEventListener('submit', async e => {
+      e.preventDefault();
+      if (enviando) return;
+      const ruins = [...ficha.querySelectorAll('[required]')].filter(c => !conferir(c));
+      if (ruins.length) {
+        estado.textContent = 'Confira os campos destacados para continuar.';
+        evento('formulario_erro', { campos: ruins.map(c => c.name).join(',') });
+        ruins[0].focus(); return;
+      }
+      const f = Object.fromEntries([...new FormData(ficha)].map(([k, v]) => [k, String(v).trim()]));
+      if (JSON.stringify(f) === ultimoEnvio) { seguir(); return; }   // mesmos dados já registrados: não duplica o lead
+      const base = { conversion_identifier: CONFIG.conversao, email: f.email, name: f.nome, mobile_phone: f.whatsapp };
+      [['utm_source', 'traffic_source'], ['utm_medium', 'traffic_medium'], ['utm_campaign', 'traffic_campaign'], ['utm_term', 'traffic_value']].forEach(([u, k]) => { if (origem[u]) base[k] = origem[u]; });
+      if (f.aceite) base.legal_bases = [{ category: 'communications', type: 'consent', status: 'granted' }];
+      enviando = true; enviar.disabled = true; estado.textContent = 'Enviando…';
+      try {
+        let r = await registrar({ ...base, cf_numero_de_funcionarios: f.funcionarios, cf_empresa_tem_canal_de_denuncias: f.canal });
+        // Se o RD recusar as novas opções dos campos personalizados, o lead entra mesmo assim, com as respostas em tags.
+        if (r.status === 400 || r.status === 422) r = await registrar({ ...base, tags: ['lp-guia-visual', etiqueta('porte: ' + f.funcionarios), etiqueta('canal: ' + f.canal)] });
         if (!r.ok) throw new Error('status ' + r.status);
-        enviado = true;
-        estado.textContent = ENVIO.hotmart ? 'Dados recebidos. Abrindo o pagamento na Hotmart.' : 'Dados recebidos. O link de pagamento ainda não está disponível nesta página.';
+        ultimoEnvio = JSON.stringify(f);
+        evento('lead_gerado', { porte: f.funcionarios, canal_denuncias: f.canal });
         seguir();
       } catch (err) {
         estado.textContent = 'Não foi possível enviar agora. Seus dados continuam no formulário: tente de novo em instantes.';
-      } finally { clearTimeout(timer); enviar.disabled = false; }
+        evento('formulario_erro', { campos: 'envio' });
+      } finally { enviando = false; enviar.disabled = false; }
     });
-    medir();
 
-    // Inclinação leve do guia e da folha com o ponteiro (até 5 graus), um quadro por vez.
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      let quadro = 0;
-      addEventListener('pointermove', e => {
-        if (quadro) return;
-        quadro = requestAnimationFrame(() => {
-          quadro = 0;
-          const r = document.documentElement.style;
-          r.setProperty('--ry', `${(e.clientX / innerWidth - .5) * 10}deg`);
-          r.setProperty('--rx', `${(.5 - e.clientY / innerHeight) * 10}deg`);
-          r.setProperty('--mx', e.clientX + 'px'); r.setProperty('--my', e.clientY + 'px');
-        });
-      }, { passive: true });
-    }
+    /* ---------- CTA fixo ---------- */
+    const fixo = $('.fixo'), fora = new Set();
+    const obs = new IntersectionObserver(es => {
+      es.forEach(e => e.isIntersecting ? fora.add(e.target) : fora.delete(e.target));
+      fixo.classList.toggle('on', !fora.size);
+    });
+    [$('#topo'), $('#oferta'), $('#compra')].forEach(e => obs.observe(e));
   </script>
 </body>
 </html>
